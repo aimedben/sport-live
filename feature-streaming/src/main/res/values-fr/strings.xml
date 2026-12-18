@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Écran de streaming (StreamingScreen.kt) -->
+    <string name="streaming_ui_title">Stream en direct</string>
+    <string name="streaming_obs_content_desc">Ouvrir le contrôle OBS</string>
+    <string name="streaming_settings_content_desc">Ouvrir les paramètres</string>
+    <string name="streaming_help_content_desc">Ouvrir l\'aide</string>
+    <string name="streaming_start">Démarrer le stream</string>
+    <string name="streaming_preparing">Préparation…</string>
+    <string name="streaming_stop">Arrêter le stream</string>
+    <string name="streaming_cancel_start">Annuler le démarrage</string>
+    <string name="streaming_retry">Réessayer</string>
+    <string name="streaming_stabilization_on">Stabilisation : activée</string>
+    <string name="streaming_stabilization_off">Stabilisation : désactivée</string>
+    <string name="streaming_torch_on">Lampe torche : activée</string>
+    <string name="streaming_torch_off">Lampe torche : désactivée</string>
+    <string name="streaming_focus_inf">Mise au point : ∞</string>
+    <string name="streaming_focus_auto">Mise au point : auto</string>
+    <string name="streaming_error_prefix">Erreur : %1$s</string>
+    <!-- Causes d'échec du moteur (StreamingState.Failed.reasonRes) -->
+    <string name="streaming_error_encoder_preparation">Préparation audio/vidéo impossible</string>
+    <string name="streaming_error_camera_unavailable">Aucune caméra disponible pour la direction choisie</string>
+    <string name="streaming_error_camera_configuration">La caméra n\'a pas pu être configurée sur cet appareil. Vérifiez qu\'une autre application n\'utilise pas la caméra et relancez le stream.</string>
+    <string name="streaming_error_camera_busy">La caméra est actuellement indisponible. Fermez les autres applications de caméra et relancez le stream.</string>
+    <string name="streaming_error_camera_disconnected">La caméra a été déconnectée ou est indisponible. Vérifiez les autres applications de caméra et relancez le stream.</string>
+    <string name="streaming_error_camera_failed">Erreur de caméra. Fermez les autres applications de caméra et relancez le stream.</string>
+    <string name="streaming_error_screen_capture_consent">Capture d\'écran non autorisée — relancez le stream et confirmez dans la boîte de dialogue système</string>
+    <string name="streaming_error_service_start">Le service de streaming n\'a pas pu démarrer</string>
+    <string name="streaming_error_unknown">Erreur inconnue</string>
+    <string name="streaming_permission_required">Les autorisations de caméra, de microphone et de notifications sont requises pour le streaming. Appuyez à nouveau sur Go Live et autorisez-les.</string>
+    <string name="streaming_target_idle">prêt</string>
+    <string name="streaming_target_preparing">connexion…</string>
+    <string name="streaming_target_streaming">en direct</string>
+    <string name="streaming_target_failed">échec</string>
+    <string name="streaming_target_bitrate_kbps">%1$s kbps</string>
+    <string name="streaming_target_bitrate_mbps">%1$.1f Mbit/s</string>
+    <string name="streaming_source_camera">Caméra</string>
+    <string name="streaming_source_screen">Écran</string>
+    <string name="streaming_source_video">Vidéo</string>
+    <string name="streaming_source_uvc">Caméra UVC</string>
+    <string name="streaming_source_screen_active_hint">Capture d\'écran active — l\'écran de l\'appareil est diffusé.</string>
+    <string name="streaming_source_video_active_hint">Lecteur vidéo actif — le fichier sélectionné est diffusé.</string>
+    <string name="streaming_source_video_pick">Choisir une vidéo</string>
+    <string name="streaming_source_video_pick_hint">Choisissez un fichier vidéo à diffuser.</string>
+    <plurals name="twitch_viewers_count">
+        <item quantity="one">%1$d spectateur</item>
+        <item quantity="other">%1$d spectateurs</item>
+        <item quantity="many">%1$d spectateurs</item>
+    </plurals>
+
+    <!-- Scènes (scènes de base) + changeur de scènes automatique (StreamingScreen.kt) -->
+    <string name="scene_bar_title">Scènes</string>
+    <string name="scene_empty_hint">Aucune scène — enregistrez la configuration actuelle via « + »</string>
+    <string name="scene_name_hint">Nom de la scène</string>
+    <string name="scene_add">Enregistrer</string>
+    <string name="scene_add_cancel">Annuler</string>
+    <string name="scene_delete_desc">Supprimer la scène active</string>
+    <string name="scene_default_name">Scène %1$d</string>
+    <string name="scene_auto_switch">Bascule auto</string>
+    <string name="scene_interval_seconds">Intervalle (s)</string>
+
+
+    <!-- Effets vidéo (VideoFilter.kt) -->
+    <string name="video_filter_none">Pas de filtre</string>
+    <string name="video_filter_grayscale">Noir et blanc</string>
+    <string name="video_filter_sepia">Sépia</string>
+    <string name="video_filter_noise">Bruit</string>
+    <string name="video_filter_negative">Négatif</string>
+    <string name="video_filter_edge_detection">Détection de contours</string>
+    <string name="video_filter_cartoon">Dessin animé</string>
+    <string name="video_filter_pixelated">Pixélisé</string>
+    <string name="video_filter_blur">Flou</string>
+    <string name="video_filter_beauty">Beauté</string>
+    <string name="video_filter_duotone">Bichromie</string>
+    <string name="streaming_filter_content_desc">Changer de filtre vidéo</string>
+    <string name="streaming_filter_label">Filtre : %1$s</string>
+
+    <!-- Low-Light-Boost (LowLightBoostController.kt) -->
+    <string name="streaming_boost_on">Boost : Activé</string>
+    <string name="streaming_boost_off">Boost : Désactivé</string>
+
+    <!-- Color-Spaces + 3D-LUTs (LutController.kt, ColorSpace.kt) -->
+    <string name="streaming_lut_none">Pas de LUT</string>
+    <string name="streaming_lut_warm">LUT : Chaud</string>
+    <string name="streaming_lut_cool">LUT : Froid</string>
+    <string name="color_space_srgb">sRGB</string>
+    <string name="color_space_p3">Display P3</string>
+    <string name="color_space_apple_log">Apple Log</string>
+    <string name="streaming_color_space_label">Espace colorimétrique : %1$s</string>
+
+    <!-- Écran de lecture (PlaybackScreen.kt) -->
+    <string name="playback_previous">Précédent</string>
+    <string name="playback_play_pause">Lecture/Pause</string>
+    <string name="playback_next">Suivant</string>
+
+    <!-- Bibliothèque de replays (ReplayLibraryScreen.kt) -->
+    <string name="replay_library_title">Replays</string>
+    <string name="replay_library_back">Retour</string>
+    <string name="replay_library_empty">Aucun replay pour le moment — lance un enregistrement via le bouton d\'enregistrement de l\'écran de streaming.</string>
+    <string name="replay_library_empty_action">Aller à l\'écran de streaming</string>
+    <string name="replay_library_play">Lire</string>
+    <string name="replay_library_share">Partager</string>
+    <string name="replay_use_as_source">Utiliser comme source de flux</string>
+    <string name="replay_use_as_source_title">Source de replay active</string>
+    <string name="replay_use_as_source_text">« %1$s » est diffusée en boucle comme source vidéo. Enregistre une scène pour affecter cette source de façon permanente.</string>
+    <string name="replay_use_as_source_ok">OK</string>
+    <string name="streaming_source_replay_active_hint">Source de replay active — l’enregistrement est diffusé en boucle.</string>
+    <string name="replay_library_delete">Supprimer</string>
+    <string name="replay_library_delete_all">Tout supprimer</string>
+    <string name="replay_library_delete_title">Supprimer le replay ?</string>
+    <string name="replay_library_delete_text">« %1$s » sera définitivement supprimé.</string>
+    <string name="replay_library_delete_confirm">Supprimer</string>
+    <string name="replay_library_delete_cancel">Annuler</string>
+    <string name="replay_library_close_player">Fermer</string>
+
+    <!-- Enregistrement de replay (StreamingScreen.kt) -->
+    <string name="streaming_replay_record">Enregistrer</string>
+    <string name="streaming_replay_stop">Arrêter l\'enregistrement</string>
+
+    <!-- Exposition et balance des blancs (StreamingScreen.kt) -->
+    <string name="streaming_exposure_label">Exposition %1$d</string>
+    <string name="streaming_auto_exposure_on">Exposition : Auto</string>
+    <string name="streaming_auto_exposure_off">Exposition : Manuel</string>
+    <string name="streaming_auto_wb_on">Balance des blancs : Auto</string>
+    <string name="streaming_auto_wb_off">Balance des blancs : Désactivée</string>
+
+    <!-- Auto-contrôle (StreamConfigValidator.kt) -->
+    <string name="stream_secondary_label">Deuxième cible : </string>
+    <string name="stream_error_no_url">Aucune URL de stream configurée. Veuillez la renseigner dans les paramètres.</string>
+    <string name="stream_error_bad_scheme">Protocole non pris en charge « %1$s ». Les protocoles autorisés sont rtmp, rtmps et srt.</string>
+    <string name="stream_error_host_is_scheme">L’hôte « %1$s » ressemble à un jeton de protocole mal placé (p. ex. « rtmp:srt://host ») — vérifiez l’URL de stream.</string>
+    <string name="stream_error_no_host">L\'URL de stream ne contient aucun hôte de serveur valide (p. ex. rtmp://live.twitch.tv/app).</string>
+    <string name="stream_error_no_key">Aucune clé de stream renseignée. Twitch, YouTube et Kick exigent une clé.</string>
+    <string name="stream_error_srt_tls">TLS ne s\'applique pas à une URL srt:// — l\'URL sera utilisée sans chiffrement.</string>
+    <string name="streaming_preflight_title">Vérifier avant le direct</string>
+    <string name="streaming_preflight_dismiss">Fermer le panneau</string>
+    <string name="streaming_preflight_encoder_cbr_mismatch">L\'encodeur %1$s fonctionne en %2$s alors que le CBR est annoncé.</string>
+    <string name="streaming_preflight_encoder_vbr_only">L\'encodeur %1$s fonctionne en %2$s — le CBR n\'est pas pris en charge.</string>
+    <string name="streaming_preflight_start_anyway">Démarrer quand même</string>
+    <string name="streaming_preflight_blocked">Démarrage bloqué : corrigez d\'abord les erreurs.</string>
+    <string name="streaming_preflight_fix_settings">Corriger dans les réglages</string>
+    <string name="streaming_preflight_fix_permissions">Ouvrir les autorisations</string>
+    <string name="streaming_preflight_permission_camera_granted">Autorisation caméra : accordée</string>
+    <string name="streaming_preflight_permission_camera_missing">Autorisation caméra : manquante, demandée au démarrage</string>
+    <string name="streaming_preflight_permission_microphone_granted">Autorisation micro : accordée</string>
+    <string name="streaming_preflight_permission_microphone_missing">Autorisation micro : manquante, demandée au démarrage</string>
+    <string name="streaming_preflight_permission_notifications_granted">Autorisation de notification : accordée</string>
+    <string name="streaming_preflight_permission_notifications_missing">Autorisation de notification : manquante, demandée au démarrage</string>
+    <string name="streaming_preflight_precondition_stream_running">Une diffusion est déjà en cours. Arrêtez-la d\'abord.</string>
+    <string name="streaming_preflight_precondition_no_source">La scène active ne contient aucune source vidéo, le direct affiche une image fixe.</string>
+    <string name="streaming_preflight_precondition_target_failed">La cible de diffusion n\'a pas répondu au dernier essai, le démarrage réessaie.</string>
+
+    <!-- A11y : descriptions d'état pour les contrôles de streaming (TalkBack) -->
+    <string name="streaming_a11y_state_on">Activé</string>
+    <string name="streaming_a11y_state_off">Désactivé</string>
+
+    <!-- Anonymisation (éditeur de zones, P1) -->
+    <string name="privacy_master_toggle_label">Anonymisation</string>
+    <string name="streaming_privacy_zones">Zones</string>
+    <string name="privacy_zone_editor_title">Éditeur de zones (anonymisation)</string>
+    <string name="privacy_zone_editor_hint">Faire glisser déplace une zone, glisser sur le bord la redimensionne. 4 zones maximum.</string>
+    <string name="privacy_zone_add">Ajouter une zone</string>
+    <string name="privacy_zone_delete">Supprimer la zone sélectionnée</string>
+    <string name="privacy_zone_editor_close">Fermer l\'éditeur de zones</string>
+    <!-- P2b: pixélisation plein cadre (protection du lieu) -->
+    <string name="privacy_face_blur_toggle_label">Pixéliser automatiquement les visages</string>
+    <string name="privacy_full_frame_toggle_label">Pixélisation plein cadre</string>
+    <!-- P4.1 : anonymisation de l\'environnement (découpe portrait, sans modèle) -->
+    <string name="privacy_environment_toggle_label">Pixéliser l\'environnement (protection par contour)</string>
+    <string name="privacy_environment_hint_outline">Protection par contour uniquement : la personne doit rester dans la découpe au centre de l\'image. Tout ce qui est en dehors est fortement pixélisé.</string>
+    <string name="streaming_controls">Commandes</string>
+    <string name="streaming_replay_start_error">Impossible de démarrer l’enregistrement. Vérifiez les autorisations de la caméra et du microphone, puis réessayez.</string>
+    <string name="streaming_camera_profile">Profil caméra : %1$d×%2$d · %3$d ips</string>
+    <string name="streaming_camera_profile_fallback">Profil compatible appliqué</string>
+    <string name="streaming_camera_measured_fps">Mesuré : %1$d ips</string>
+    <string name="streaming_encoder_bitrate_mode">Encodeur : %1$s · cible %2$s kbit/s · %3$s</string>
+    <string name="scene_editor_title">Éditeur de scène</string>
+    <string name="scene_editor_cancel">Annuler</string>
+    <string name="scene_editor_undo">Annuler la modification</string>
+    <string name="scene_editor_redo">Rétablir</string>
+    <string name="scene_editor_save">Enregistrer</string>
+    <string name="scene_editor_image">Image</string>
+    <string name="scene_editor_video">Vidéo</string>
+    <string name="scene_editor_clock">Horloge</string>
+    <string name="scene_editor_screen">Écran</string>
+    <string name="scene_editor_gesture_hint">Glissez pour déplacer ; pincez pour redimensionner et pivoter. Utilisez les poignées pour ajuster précisément.</string>
+    <string name="scene_editor_rename">Renommer</string>
+    <string name="scene_editor_add_source">Ajouter une source</string>
+    <string name="scene_editor_live_hint">Les modifications apparaissent immédiatement dans la prévisualisation et la diffusion. Enregistrer les conserve ; Annuler restaure la disposition précédente.</string>
+    <string name="scene_editor_privacy_hint">Le mode confidentialité masque les sources en direct supplémentaires.</string>
+    <string name="scene_editor_error">Échec de l’opération. Vérifiez les autorisations et réessayez.</string>
+    <string name="scene_editor_fullscreen">Plein écran</string>
+    <string name="scene_editor_pip">Image dans l’image</string>
+    <string name="scene_editor_split">Côte à côte</string>
+    <string name="scene_editor_duplicate">Dupliquer</string>
+    <string name="scene_editor_raise">Avancer</string>
+    <string name="scene_editor_lower">Reculer</string>
+    <string name="scene_editor_remove">Supprimer</string>
+    <string name="scene_editor_visible">Visible</string>
+    <string name="scene_editor_active">Active</string>
+    <string name="scene_editor_offline">Hors ligne</string>
+    <string name="scene_editor_permission">Autorisation requise</string>
+    <string name="scene_editor_suspended">Suspendue</string>
+    <string name="scene_editor_retry">Réessayer</string>
+    <string name="scene_editor_authorize_screen">Autoriser la capture d’écran</string>
+    <string name="scene_editor_text">Texte</string>
+    <string name="scene_editor_x">X</string>
+    <string name="scene_editor_y">Y</string>
+    <string name="scene_editor_width">Largeur</string>
+    <string name="scene_editor_height">Hauteur</string>
+    <string name="scene_editor_rotation">Rotation</string>
+    <string name="scene_editor_opacity">Opacité</string>
+    <string name="scene_editor_crop_left">Rogner à gauche</string>
+    <string name="scene_editor_crop_top">Rogner en haut</string>
+    <string name="scene_editor_crop_right">Rogner à droite</string>
+    <string name="scene_editor_crop_bottom">Rogner en bas</string>
+    <string name="scene_editor_fade">Transition en fondu</string>
+    <string name="scene_editor_duration">Durée</string>
+    <string name="scene_editor_camera">Caméra</string>
+    <string name="scene_editor_no_sources">Aucune source disponible</string>
+    <string name="scene_editor_reuse">Réutiliser une source enregistrée</string>
+    <string name="scene_editor_camera_front">Caméra avant %1$s</string>
+    <string name="scene_editor_camera_external">Caméra externe %1$s</string>
+    <string name="scene_editor_camera_back">Caméra arrière %1$s</string>
+    <string name="scene_editor_degrees">%1$d°</string>
+    <string name="scene_editor_millis">%1$d ms</string>
+    <string name="scene_editor_percent">%1$d%%</string>
+    <string name="scene_editor_property_value">%1$s : %2$s</string>
+    <string name="scene_editor_open">Modifier les calques</string>
+    <string name="scene_editor_usb">Caméra USB</string>
+    <string name="scene_editor_usb_device">%1$s (%2$s)</string>
+
+    <!-- Applied capture path and measured output, separate from the requested preset. -->
+    <string name="camera_mode_title">Mode caméra</string>
+    <string name="camera_mode_standard">Standard</string>
+    <string name="camera_mode_experimental">60 FPS — expérimental</string>
+    <string name="camera_mode_description">Capture alternative avec filtres GL et superpositions. Charge accrue ; commandes caméra limitées pendant le mode expérimental.</string>
+    <string name="camera_mode_locked">Modifiable uniquement avant un enregistrement ou une diffusion.</string>
+    <string name="camera_mode_unsupported">Indisponible pour la caméra, la résolution ou les codecs sélectionnés.</string>
+    <string name="camera_mode_applied">Mode appliqué : %1$s</string>
+    <string name="camera_mode_fps_pending">FPS mesurés : en attente des images</string>
+    <string name="camera_mode_measured_fps">FPS mesurés : %1$d</string>
+    <string name="camera_mode_fallback_unsupported">Capture à 60 FPS non prise en charge. Mode standard utilisé.</string>
+    <string name="camera_mode_fallback_preparation">Échec de préparation à 60 FPS. Mode standard utilisé.</string>
+    <string name="camera_mode_capture_failed">Caméra expérimentale 60 FPS en panne. Enregistrement et diffusion arrêtés ; le mode standard est utilisé.</string>
+    <string name="camera_device_fallback">Échec de la configuration de la caméra. Redémarrage avec le profil standard (720p, 30 FPS).</string>
+    <string name="camera_device_failed">Caméra indisponible. Vérifiez si une autre application utilise la caméra.</string>
+    <string name="camera_mode_recording_failed">Impossible de démarrer l’enregistrement.</string>
+    <string name="camera_mode_preparing">Préparation de la caméra à 60 FPS…</string>
+    <string name="streaming_mode_fps">%1$d FPS</string>
+    <string name="streaming_bitrate_pending">— kbit/s</string>
+    <string name="streaming_uptime">%1$02d:%2$02d:%3$02d</string>
+    <string name="streaming_stop_confirm_title">Arrêter la diffusion ?</string>
+    <string name="streaming_stop_confirm_message">La diffusion en direct sera arrêtée pour toutes les destinations.</string>
+    <string name="streaming_stop_confirm">Arrêter</string>
+    <string name="streaming_keep_live">Continuer la diffusion</string>
+    <string name="preview_zoom_picker">Commandes de zoom</string>
+    <string name="preview_zoom_ratio">%1$s×</string>
+    <string name="streaming_fps_pending">— FPS</string>
+
+    <!-- YouTube Live (YouTubeLiveScreen.kt) -->
+    <string name="yt_live_screen_title">YouTube Live</string>
+    <string name="yt_live_nav_back">Retour</string>
+    <string name="yt_live_open_menu">YouTube Live</string>
+    <string name="yt_live_status_disconnected">Déconnecté</string>
+    <string name="yt_live_status_authenticating">Authentification…</string>
+    <string name="yt_live_status_connected">Connecté</string>
+    <string name="yt_live_status_preparing_broadcast">Préparation de la diffusion</string>
+    <string name="yt_live_status_connecting_encoder">Connexion de l’encodeur</string>
+    <string name="yt_live_status_sending_video">Envoi de la vidéo</string>
+    <string name="yt_live_status_receiving_video">YouTube reçoit la vidéo</string>
+    <string name="yt_live_status_live">EN DIRECT</string>
+    <string name="yt_live_status_reconnecting">Reconnexion</string>
+    <string name="yt_live_status_error">Erreur</string>
+    <string name="yt_live_account_title">Compte YouTube</string>
+    <string name="yt_live_connect_desc">Connectez votre compte Google via OAuth pour charger votre chaîne YouTube et lancer une diffusion en direct.</string>
+    <string name="yt_live_connect_button">Connecter un compte YouTube</string>
+    <string name="yt_live_disconnect_button">Déconnecter</string>
+    <string name="yt_live_channel_id">ID de chaîne : %1$s</string>
+    <string name="yt_live_select_channel">Sélectionner une chaîne</string>
+    <string name="yt_live_channel_avatar_desc">Avatar de la chaîne YouTube</string>
+    <string name="yt_live_broadcast_section">Configuration de la diffusion</string>
+    <string name="yt_live_title_label">Titre de la diffusion</string>
+    <string name="yt_live_title_placeholder">ex. Match à domicile</string>
+    <string name="yt_live_description_label">Description</string>
+    <string name="yt_live_description_placeholder">Détails facultatifs du match ou du direct</string>
+    <string name="yt_live_privacy_label">Visibilité</string>
+    <string name="yt_live_privacy_public">Public</string>
+    <string name="yt_live_privacy_unlisted">Non répertorié</string>
+    <string name="yt_live_privacy_private">Privé</string>
+    <string name="yt_live_resolution_label">Résolution</string>
+    <string name="yt_live_fps_label">FPS</string>
+    <string name="yt_live_fps_option">%1$d FPS</string>
+    <string name="yt_live_start_button">Lancer le LIVE</string>
+    <string name="yt_live_stop_button">Arrêter le LIVE</string>
+    <string name="yt_live_open_camera_button">Ouvrir l’aperçu caméra</string>
+    <string name="yt_live_watch_link_label">Lien vidéo YouTube Live</string>
+    <string name="yt_live_copy_link">Copier le lien</string>
+    <string name="yt_live_open_link">Ouvrir sur YouTube</string>
+    <string name="yt_live_link_copied">Lien YouTube Live copié</string>
+    <string name="yt_live_reconnecting_progress">Tentative %1$d sur %2$d — diffusion active conservée</string>
+    <string name="yt_live_bitrate_value">%1$d kbps</string>
+    <string name="yt_live_stream_health">État du flux : %1$s</string>
+    <string name="yt_live_stop_confirm_title">Arrêter YouTube Live ?</string>
+    <string name="yt_live_stop_confirm_message">La transmission sera coupée et la diffusion YouTube sera terminée.</string>
+    <string name="yt_live_stop_confirm">Arrêter le LIVE</string>
+    <string name="yt_live_keep_live">Continuer</string>
+    <string name="yt_live_dismiss_error">Fermer</string>
+    <string name="yt_live_error_auth_cancelled">Autorisation YouTube annulée.</string>
+    <string name="yt_live_error_auth_required">Autorisation YouTube requise. Veuillez connecter votre compte.</string>
+    <string name="yt_live_error_token_expired">Jeton d’accès expiré. Veuillez reconnecter votre compte.</string>
+    <string name="yt_live_error_play_services">Les services Google Play sont indisponibles ou obsolètes.</string>
+    <string name="yt_live_error_no_channel">Aucune chaîne YouTube trouvée pour ce compte Google.</string>
+    <string name="yt_live_error_live_not_enabled">La diffusion en direct n’est pas activée sur cette chaîne (%1$s).</string>
+    <string name="yt_live_error_quota">Quota API YouTube dépassé. Réessayez plus tard.</string>
+    <string name="yt_live_error_missing_title">Veuillez saisir un titre de diffusion.</string>
+    <string name="yt_live_error_network">Erreur réseau lors de la communication avec YouTube.</string>
+    <string name="yt_live_error_api">Erreur API YouTube (%1$d) : %2$s</string>
+    <string name="yt_live_error_encoder">Erreur encodeur/RTMPS : %1$s</string>
+    <string name="yt_live_error_transition">Impossible de passer en direct sur YouTube : %1$s</string>
+    <string name="yt_live_error_ingestion">YouTube n’a pas fourni d’URL RTMPS valide.</string>
+    <string name="yt_live_permission_required">Les autorisations caméra, micro et notifications sont requises pour passer en LIVE.</string>
+</resources>

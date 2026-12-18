@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Chat-Overlay über der Streaming-Vorschau (ui/ChatOverlay.kt) -->
+    <string name="chat_overlay_not_configured">Chat-Overlay: nicht konfiguriert (Bot-Login + Token + Client-ID in den Einstellungen)</string>
+    <string name="chat_overlay_connecting">Verbinde…</string>
+    <string name="chat_overlay_channel">Chat: %1$s</string>
+    <!-- Event-Alerts (Follow/Sub/Raid) im Chat-Overlay (ui/ChatOverlay.kt) -->
+    <string name="chat_alert_follow">🔔 %1$s folgt jetzt!</string>
+    <string name="chat_alert_subscribe">🎉 %1$s abonniert (%2$s)</string>
+    <string name="chat_alert_subscribe_plain">🎉 %1$s abonniert</string>
+    <string name="chat_alert_sub_gift">" · Geschenk von %1$s"</string>
+    <plurals name="chat_alert_gift">
+        <item quantity="one">🎁 %1$s verschenkt %2$d Sub</item>
+        <item quantity="other">🎁 %1$s verschenkt %2$d Subs</item>
+    </plurals>
+    <plurals name="chat_alert_gift_anonymous">
+        <item quantity="one">🎁 Anonym verschenkt %1$d Sub</item>
+        <item quantity="other">🎁 Anonym verschenkt %1$d Subs</item>
+    </plurals>
+    <plurals name="chat_alert_gift_cumulative">
+        <item quantity="one">" · %1$d gesamt"</item>
+        <item quantity="other">" · %1$d gesamt"</item>
+    </plurals>
+    <string name="chat_alert_resub">🔁 %1$s verlängert (%2$s) — Monat %3$d</string>
+    <string name="chat_alert_resub_plain">🔁 %1$s verlängert — Monat %2$d</string>
+    <string name="chat_alert_resub_streak">" · Serie %1$d"</string>
+    <plurals name="chat_alert_raid">
+        <item quantity="one">⚔️ Raid von %1$s (%2$d Viewer)</item>
+        <item quantity="other">⚔️ Raid von %1$s (%2$d Viewer)</item>
+    </plurals>
+    <string name="chat_alert_hype_train">🚂 Hype-Train Level %1$d — %2$d/%3$d</string>
+    <string name="chat_alert_hype_train_active">🚂 Hype-Train aktiv</string>
+    <string name="chat_alert_hype_train_end">🚂 Hype-Train beendet — Level %1$d</string>
+
+    <!-- Shared-Chat-Session (Twitch "Stream Together"): dezenter Hinweis im Overlay -->
+    <string name="chat_shared_chat_active">🔗 Gemeinsamer Chat mit %1$s</string>
+    <plurals name="chat_shared_chat_active_host">
+        <item quantity="one">🔗 Gemeinsamer Chat — %1$d Kanal</item>
+        <item quantity="other">🔗 Gemeinsamer Chat — %1$d Kanäle</item>
+    </plurals>
+    <!-- Twitch-Kanalintegration: lokalisierte Fehler (TwitchChannelViewModel/TwitchChannelClient),
+         sichtbar in den Settings- und Streaming-Oberflächen -->
+    <string name="twitch_channel_error_not_configured">Twitch-Kanal ist nicht vollständig konfiguriert.</string>
+    <string name="twitch_channel_error_load_failed">Twitch-Kanalinformationen konnten nicht geladen werden.</string>
+    <string name="twitch_channel_error_save_failed">Twitch-Kanalinformationen konnten nicht gesetzt werden.</string>
+    <string name="twitch_channel_error_client_not_configured">Twitch-Kanal ist nicht konfiguriert. Benötigt werden Kanal, OAuth-Token und Client-ID.</string>
+    <string name="twitch_channel_error_viewer_count_failed">Twitch-Viewerzahl konnte nicht geladen werden.</string>
+    <string name="twitch_channel_error_channel_resolve_failed">Twitch-Kanal %1$s konnte nicht aufgelöst werden.</string>
+    <string name="twitch_channel_error_empty_fields">Titel und Kategorie dürfen nicht beide leer sein.</string>
+    <string name="twitch_channel_error_category_not_found">Twitch-Kategorie "%1$s" wurde nicht gefunden.</string>
+    <string name="twitch_channel_error_category_search_failed">Twitch-Kategorie konnte nicht gesucht werden.</string>
+    <string name="twitch_channel_error_http_401">Twitch-Authentifizierung fehlgeschlagen (401). OAuth-Token oder Client-ID prüfen.</string>
+    <string name="twitch_channel_error_http_403">Twitch verweigert die Anfrage (403). Für Änderungen wird der Scope channel:manage:broadcast benötigt.</string>
+    <string name="twitch_channel_error_http_429">Twitch-Rate-Limit erreicht (429).</string>
+    <string name="twitch_channel_error_http">Twitch-Anfrage fehlgeschlagen (HTTP %1$s).</string>
+</resources>

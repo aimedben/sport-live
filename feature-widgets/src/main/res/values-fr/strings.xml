@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_time_label">🕒 %1$s</string>
+    <string name="widget_date_label">%1$s</string>
+    <string name="widget_location_label">📍 %1$s</string>
+    <string name="widget_speed_label">🚗 %1$s</string>
+    <string name="widget_altitude_label">⛰️ %1$s</string>
+
+    <!-- Widget image (logo/filigrane) -->
+    <string name="image_widget_description">Image superposée du stream</string>
+    <string name="slideshow_widget_description">Image du diaporama</string>
+    <string name="qr_code_widget_description">Superposition code QR</string>
+
+    <!-- Superposition sous-titres (reconnaissance vocale, ligne PARITY 143) -->
+    <string name="subtitles_unavailable">Aucune reconnaissance vocale disponible sur cet appareil</string>
+    <string name="subtitles_error_network">Reconnaissance vocale : erreur réseau — nouvel essai…</string>
+    <string name="subtitles_error_audio">Micro indisponible (occupé par une autre application ?)</string>
+    <string name="subtitles_error_permission">Autorisation micro manquante — à accorder dans les paramètres</string>
+    <string name="subtitles_error_busy">Reconnaissance vocale occupée — nouvel essai…</string>
+    <string name="subtitles_error_speech_timeout">Rien entendu — écoute en cours…</string>
+    <string name="subtitles_error_generic">Erreur de reconnaissance vocale</string>
+    <string name="subtitles_error_language_not_supported">La reconnaissance vocale ne prend pas en charge cette langue</string>
+    <string name="subtitles_error_language_unavailable">Pack de langue manquant — à télécharger dans les paramètres système</string>
+    <string name="pomodoro_phase_work">Session de travail</string>
+    <string name="pomodoro_phase_break">Pause</string>
+    <string name="pomodoro_completed_sessions">Sessions de travail terminees : %1$d</string>
+    <string name="pomodoro_start">Demarrer</string>
+    <string name="pomodoro_pause">Pause</string>
+    <string name="pomodoro_skip">Passer la phase</string>
+    <string name="pomodoro_reset">Reinitialiser</string>
+    <string name="pomodoro_save_start">Enregistrer et démarrer</string>
+</resources>

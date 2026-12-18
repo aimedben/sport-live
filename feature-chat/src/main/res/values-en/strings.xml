@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Chat overlay above the streaming preview (ui/ChatOverlay.kt) -->
+    <string name="chat_overlay_not_configured">Chat overlay: not configured (bot login + token + client ID in settings)</string>
+    <string name="chat_overlay_connecting">Connecting…</string>
+    <string name="chat_overlay_channel">Chat: %1$s</string>
+    <!-- Event alerts (follow/sub/raid) in the chat overlay (ui/ChatOverlay.kt) -->
+    <string name="chat_alert_follow">🔔 %1$s is now following!</string>
+    <string name="chat_alert_subscribe">🎉 %1$s subscribed (%2$s)</string>
+    <string name="chat_alert_subscribe_plain">🎉 %1$s subscribed</string>
+    <string name="chat_alert_sub_gift">" · gifted by %1$s"</string>
+    <plurals name="chat_alert_gift">
+        <item quantity="one">🎁 %1$s gifted %2$d sub</item>
+        <item quantity="other">🎁 %1$s gifted %2$d subs</item>
+    </plurals>
+    <plurals name="chat_alert_gift_anonymous">
+        <item quantity="one">🎁 Anonymous gifted %1$d sub</item>
+        <item quantity="other">🎁 Anonymous gifted %1$d subs</item>
+    </plurals>
+    <plurals name="chat_alert_gift_cumulative">
+        <item quantity="one">" · %1$d total"</item>
+        <item quantity="other">" · %1$d total"</item>
+    </plurals>
+    <string name="chat_alert_resub">🔁 %1$s resubscribed (%2$s) — month %3$d</string>
+    <string name="chat_alert_resub_plain">🔁 %1$s resubscribed — month %2$d</string>
+    <string name="chat_alert_resub_streak">" · %1$d-month streak"</string>
+    <plurals name="chat_alert_raid">
+        <item quantity="one">⚔️ Raid from %1$s (%2$d viewer)</item>
+        <item quantity="other">⚔️ Raid from %1$s (%2$d viewers)</item>
+    </plurals>
+    <string name="chat_alert_hype_train">🚂 Hype Train level %1$d — %2$d/%3$d</string>
+    <string name="chat_alert_hype_train_active">🚂 Hype Train active</string>
+    <string name="chat_alert_hype_train_end">🚂 Hype Train ended — level %1$d</string>
+
+    <!-- Shared chat session (Twitch "Stream Together"): subtle overlay hint -->
+    <string name="chat_shared_chat_active">🔗 Shared chat with %1$s</string>
+    <plurals name="chat_shared_chat_active_host">
+        <item quantity="one">🔗 Shared chat — %1$d channel</item>
+        <item quantity="other">🔗 Shared chat — %1$d channels</item>
+    </plurals>
+    <!-- Twitch channel integration: localized errors (TwitchChannelViewModel/TwitchChannelClient),
+         shown in the settings and streaming UI -->
+    <string name="twitch_channel_error_not_configured">The Twitch channel is not fully configured.</string>
+    <string name="twitch_channel_error_load_failed">Twitch channel information could not be loaded.</string>
+    <string name="twitch_channel_error_save_failed">Twitch channel information could not be saved.</string>
+    <string name="twitch_channel_error_client_not_configured">The Twitch channel is not configured. Channel, OAuth token and client ID are required.</string>
+    <string name="twitch_channel_error_viewer_count_failed">The Twitch viewer count could not be loaded.</string>
+    <string name="twitch_channel_error_channel_resolve_failed">Twitch channel %1$s could not be resolved.</string>
+    <string name="twitch_channel_error_empty_fields">Title and category must not both be empty.</string>
+    <string name="twitch_channel_error_category_not_found">Twitch category "%1$s" was not found.</string>
+    <string name="twitch_channel_error_category_search_failed">The Twitch category could not be searched.</string>
+    <string name="twitch_channel_error_http_401">Twitch authentication failed (401). Check the OAuth token or client ID.</string>
+    <string name="twitch_channel_error_http_403">Twitch denied the request (403). The channel:manage:broadcast scope is required for changes.</string>
+    <string name="twitch_channel_error_http_429">Twitch rate limit reached (429).</string>
+    <string name="twitch_channel_error_http">Twitch request failed (HTTP %1$s).</string>
+</resources>

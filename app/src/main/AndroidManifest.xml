@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Vivid uses SAF; the capture SDK's storage/recording helpers are unused.
+         Debug declares its own legacy screenshot permission separately. -->
+    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE"
+        tools:node="remove" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"
+        tools:node="remove" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        tools:node="remove" />
+
+    <uses-feature android:name="android.hardware.camera.any" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- Text-/Info-Widget: GPS-Koordinaten + Geschwindigkeit über der Vorschau.
+         Ab Android 12 müssen FINE und COARSE zusammen deklariert werden; der
+         Provider nutzt FINE (GPS liefert auch Geschwindigkeit). -->
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <!-- Web-Remote-Control über LAN: ab Android 17 (API 37) Pflicht für Apps
+         mit targetSdk 37, damit die App auf das lokale Netzwerk zugreifen darf. -->
+    <uses-permission android:name="android.permission.ACCESS_LOCAL_NETWORK" />
+
+    <!-- Foreground-Service: Stream läuft im Hintergrund weiter -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CAMERA" />
+    <!-- MediaProjection-FGS-Typ (Android 14+): die Screen-Capture-Quelle (S2)
+         braucht den Typ, sonst SecurityException beim Go-Live (VIVID-39, #221). -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- Pomodoro-Timer: kurze Vibration am Phasenende (In-App-Timer). -->
+    <uses-permission android:name="android.permission.VIBRATE" />
+
+    <application
+        android:name=".irlbroadcaster.VividApplication"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:localeConfig="@xml/locales_config"
+        tools:targetApi="33"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Vivid"> <!-- Make sure this theme name matches your app's theme -->
+        <service
+            android:name=".irlbroadcaster.StreamingService"
+            android:exported="false"
+            android:foregroundServiceType="microphone|camera|mediaProjection" />
+
+        <!-- Benachrichtigungszugriff (vom Nutzer in den Systemeinstellungen gewährt)
+             → erlaubt dem Chat-Bot, Media-Sessions fremder Apps zu steuern
+             (!song / !next / !pause / !play / !prev). Der Listener liest keine
+             Benachrichtigungen aus, er ist nur der Zugriffs-Marker. -->
+        <service
+            android:name="com.vivid.feature.chat.media.MediaNotificationListener"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+            <intent-filter>
+                <action android:name="android.service.notification.NotificationListenerService" />
+            </intent-filter>
+        </service>
+
+        <!-- FileProvider: Teilen von Replay-MP4s (ReplayLibraryViewModel.shareIntent)
+             ohne Speicher-Permissions. -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+        <!-- MainActivity applies the saved operating mode only on the streaming destination. -->
+        <activity
+            android:name=".irlbroadcaster.MainActivity"
+            android:exported="true"
+            android:screenOrientation="fullSensor"
+            tools:ignore="LockedOrientationActivity,DiscouragedApi"
+            android:theme="@style/Theme.Vivid">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="vivid" android:host="oauth" android:path="/twitch" />
+                <data android:scheme="vivid" android:host="oauth" android:path="/facebook" />
+            </intent-filter>
+        </activity>
+
+
+
+        <!-- Startup-Safe-Mode-Diagnose (Crash-Schleife): keine Intent-
+             Filter, nur programmatisch aus MainActivity erreichbar. -->
+        <activity
+            android:name=".irlbroadcaster.CrashDiagnosticsActivity"
+            android:exported="false"
+            android:label="@string/crash_diag_title" />
+</application>
+
+</manifest>

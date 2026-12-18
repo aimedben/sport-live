@@ -1,0 +1,483 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- ===== Category overview (SettingsCategories.kt) ===== -->
+    <string name="cat_streaming_title">Streaming &amp; OBS</string>
+    <string name="cat_streaming_subtitle">Stream URL/key, platform presets, multi-streaming, OBS connection</string>
+    <string name="cat_appearance_title">Interface</string>
+    <string name="cat_appearance_subtitle">Stream screen orientation, language, appearance and local overlays.</string>
+    <string name="cat_overlays_title">Scenes &amp; widgets</string>
+    <string name="cat_overlays_subtitle">Twitch chat, text/info, image, QR code, battery and grid widgets</string>
+    <string name="cat_chatbot_title">Chat Bot &amp; AI</string>
+    <string name="cat_chatbot_subtitle">Mode, bot account/LLM, limits, owner access, media commands</string>
+    <string name="cat_remote_title">Remote &amp; Privacy</string>
+    <string name="cat_remote_subtitle">Web remote control (LAN), Sentry error reports</string>
+    <string name="cat_about_title">About &amp; Updates</string>
+    <string name="cat_about_subtitle">Version, update badge, release info</string>
+    <string name="cat_logs_title">Logs &amp; Diagnostics</string>
+    <string name="cat_logs_subtitle">View, copy, share app logs — keys &amp; tokens are redacted</string>
+
+    <!-- ===== Overview screen (SettingsScreen.kt) ===== -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_subtitle">Choose a category — changes are applied when you save.</string>
+    <string name="settings_version">Version %1$s</string>
+    <string name="settings_update_available">· ⬆ Update available: %1$s</string>
+    <string name="settings_up_to_date">· up to date</string>
+    <string name="settings_saved_snackbar">Settings saved</string>
+
+    <!-- ===== Shared layout (SettingsSectionScaffold.kt) ===== -->
+    <string name="settings_save_button">Save</string>
+    <string name="settings_back">Back</string>
+    <string name="secret_show">Show input</string>
+    <string name="secret_hide">Hide input</string>
+
+    <!-- Theme mode + accent color display names -->
+    <string name="theme_mode_system">System</string>
+    <string name="theme_mode_light">Light</string>
+    <string name="theme_mode_dark">Dark</string>
+    <string name="theme_mode_amoled">AMOLED</string>
+    <string name="accent_vivid_green">Vivid Green</string>
+    <string name="accent_ocean_blue">Ocean Blue</string>
+    <string name="accent_royal_purple">Royal Purple</string>
+    <string name="accent_sunset_orange">Sunset Orange</string>
+    <string name="accent_rose_pink">Rose Pink</string>
+    <string name="accent_teal">Teal</string>
+
+    <!-- ===== Appearance (SettingsAppearanceScreen.kt) ===== -->
+    <string name="appearance_language_title">Language</string>
+    <string name="appearance_language_desc">Choose Vivid’s language. System follows your device language when available and uses German otherwise. Changes apply immediately.</string>
+    <string name="appearance_language_system">System</string>
+    <string name="appearance_language_german">Deutsch</string>
+    <string name="appearance_language_english">English</string>
+    <string name="appearance_language_french">Français</string>
+    <string name="appearance_language_russian">Русский</string>
+    <string name="appearance_theme_title">Theme</string>
+    <string name="appearance_mode_title">Theme mode</string>
+    <string name="appearance_mode_desc">Choose whether Vivid appears light, dark or in AMOLED mode — or follows the system. AMOLED uses pure-black surfaces (saves battery on OLED displays).</string>
+    <string name="appearance_mode_system_desc">Follows your device\'s system setting (default).</string>
+    <string name="appearance_mode_light_desc">Always light — independent of the system setting.</string>
+    <string name="appearance_mode_dark_desc">Always dark — independent of the system setting.</string>
+    <string name="appearance_mode_amoled_desc">Dark with pure-black surfaces: maximum contrast, less battery drain on OLED screens.</string>
+    <string name="appearance_accent_title">Accent color</string>
+    <string name="appearance_accent_desc">Colors buttons, switches, links and highlights. Each color is a complete Material-3 palette (TonalSpot) — Vivid Green stays the default.</string>
+
+    <!-- ===== Streaming & OBS (SettingsStreamingObsScreen.kt) ===== -->
+    <string name="streaming_section_title">Stream settings</string>
+    <string name="stream_url_label">Stream URL</string>
+    <string name="stream_url_hint">Free ingest URL: accepts any RTMP(S) or SRT target, e.g. Owncast or your own server. The platform presets above are just shortcuts.</string>
+    <string name="stream_key_label">Stream key</string>
+    <string name="stream_tls_label">Secure connection (RTMPS)</string>
+    <string name="replay_audio_title">Replay recording</string>
+    <string name="replay_audio_desc">Local MP4 recording in parallel to the stream (record button in the streaming screen).</string>
+    <string name="replay_audio_enabled">Record audio in replays</string>
+    <string name="twitch_channel_title">Twitch channel control</string>
+    <string name="twitch_channel_desc">Read live viewers and update the stream title and category through the Twitch Helix API. Changes require a broadcaster token with channel:manage:broadcast.</string>
+    <string name="twitch_channel_oauth_label">Twitch broadcaster OAuth token</string>
+    <string name="twitch_stream_title_label">Stream title</string>
+    <string name="twitch_stream_category_label">Category</string>
+    <string name="twitch_refresh_viewers">Refresh viewers</string>
+    <plurals name="twitch_viewers_count">
+        <item quantity="one">%1$d viewer</item>
+        <item quantity="other">%1$d viewers</item>
+    </plurals>
+    <string name="twitch_update_channel">Set title/category</string>
+    <string name="twitch_saving">Updating…</string>
+    <string name="multi_streaming_title">Multi-streaming (optional)</string>
+    <string name="multi_streaming_desc">Second stream target: the signal is sent to both targets simultaneously. Leave empty to use only the primary target.</string>
+    <string name="secondary_url_label">Second stream URL</string>
+    <string name="secondary_key_label">Second stream key</string>
+    <string name="obs_section_title">OBS settings</string>
+    <string name="obs_host_label">OBS host</string>
+    <string name="obs_port_label">OBS port</string>
+    <string name="obs_password_label">OBS password</string>
+    <string name="obs_tls_label">Secure connection (wss://)</string>
+    <string name="platform_twitch">Twitch</string>
+    <string name="platform_youtube">YouTube</string>
+    <string name="platform_kick">Kick</string>
+    <string name="platform_custom">Custom</string>
+
+    <!-- ===== Overlays & Widgets (SettingsOverlaysScreen.kt) ===== -->
+    <string name="overlays_chat_title">Chat overlay</string>
+    <string name="overlays_chat_desc">Shows the Twitch chat of the specified channel above the streaming preview (read via Twitch EventSub with the bot credentials). Optionally also the YouTube live chat of a channel (read anonymously) — merged into the same overlay with platform badges.</string>
+    <string name="overlays_chat_scopes">Event alerts: follows need moderator:read:followers (the bot must be a moderator), subs/gift subs/resubs channel:read:subscriptions — a missing scope only drops that alert type (chat and remaining alerts keep working). Test before going live: !testalert follow|sub|gift|resub|raid|hype in chat.</string>
+    <string name="overlays_channel_label">Twitch channel (without #)</string>
+    <string name="overlays_chat_enabled">Show chat overlay</string>
+    <!-- YouTube-Chat (Multi-Plattform-Chat, P1): anonymes innertube-Lesen -->
+    <string name="overlays_youtube_channel_label">YouTube channel ID (UC…)</string>
+    <string name="overlays_youtube_chat_enabled">Show YouTube chat</string>
+    <!-- Kick-Chat (Multi-Plattform-Chat, P2): anonymes Pusher-Lesen -->
+    <string name="overlays_kick_channel_label">Kick channel (slug)</string>
+    <string name="overlays_kick_chat_enabled">Show Kick chat</string>
+
+    <string name="overlays_widget_title">Text/info widget</string>
+    <string name="overlays_widget_desc">Shows time, GPS coordinates and speed as an overlay at the bottom right of the streaming preview. GPS/speed require the location permission.</string>
+    <string name="overlays_widget_enabled">Show widget</string>
+    <string name="overlays_widget_time">Time</string>
+    <string name="overlays_widget_location">GPS coordinates</string>
+    <string name="overlays_widget_speed">Speed</string>
+    <string name="overlays_widget_altitude">Altitude</string>
+    <string name="overlays_widget_template_label">Widget template</string>
+    <string name="overlays_widget_template_desc">Custom text with placeholders instead of the individual toggles. Available placeholders: {time} (time), {date} (date), {speed} (speed), {altitude} (altitude), {lat}/{lon} (GPS coordinates), {road} (street), {city} (city), {country} (country — placenames take a moment but are cached), {timer} (stopwatch since enabling), {distance} (distance since enabling), {gforce} (g-force). Empty template = toggle mode.</string>
+    <string name="overlays_widget_template_placeholder">e. g. {time} — {speed} km/h</string>
+    <string name="overlays_widget_template_preview">Preview: %1$s</string>
+    <string name="overlays_emotes_title">Third-party emotes</string>
+    <string name="overlays_emotes_desc">Show additional emotes from community databases in the chat overlay. Each source can be enabled/disabled individually.</string>
+    <string name="overlays_emotes_bttv">BetterTTV (BTTV)</string>
+    <string name="overlays_emotes_ffz">FrankerFaceZ (FFZ)</string>
+    <string name="overlays_emotes_7tv">7TV</string>
+    <string name="overlays_deleted_title">Deleted messages</string>
+    <string name="overlays_deleted_desc">Hide or dim deleted messages in the chat overlay. Requires moderator privileges for the bot account.</string>
+    <string name="overlays_deleted_hide">Hide deleted messages</string>
+    <string name="overlays_animate_new_messages">Animate new messages</string>
+    <string name="overlays_hype_train_title">Hype Train</string>
+    <string name="overlays_hype_train_desc">Show hype train events (EventSub channel.hype_train.*) as a banner in the chat overlay. Without the channel:read:hype_train scope only this display is skipped; chat and alerts keep running.</string>
+    <string name="overlays_hype_train_enabled">Show hype train in the overlay</string>
+    <string name="overlays_layout_title">Chat layout</string>
+    <string name="overlays_layout_desc">Customize width, height, transparency, font size and timestamp of the chat overlay.</string>
+    <string name="overlays_layout_width">Width: %1$d dp</string>
+    <string name="overlays_layout_height">Height: %1$d dp</string>
+    <string name="overlays_layout_background_alpha">Background: %1$d%% opaque</string>
+    <string name="overlays_layout_font_size">Font size: %1$d sp</string>
+    <string name="overlays_layout_show_timestamp">Show timestamp</string>
+    <string name="overlays_position_title">Position</string>
+    <string name="overlays_position_desc">Position of the chat overlay on the screen.</string>
+    <string name="overlays_position_top_start">Top left</string>
+    <string name="overlays_position_top_end">Top right</string>
+    <string name="overlays_position_bottom_start">Bottom left</string>
+    <string name="overlays_position_bottom_end">Bottom right</string>
+    <string name="overlays_colors_title">Colors</string>
+    <string name="overlays_colors_desc">Customize username, text and background color of the chat overlay (hex format #RRGGBB).</string>
+    <string name="overlays_colors_username">Username color</string>
+    <string name="overlays_colors_text">Text color</string>
+    <string name="overlays_colors_background">Background color</string>
+    <string name="overlays_color_hint">#RRGGBB</string>
+
+    <!-- Battery widget -->
+    <string name="overlays_grid_title">Grid Overlay (Positioning)</string>
+    <string name="overlays_grid_desc">Display a grid on the preview for easier positioning of widgets and images.</string>
+    <string name="overlays_grid_enabled">Show grid overlay</string>
+    <string name="overlays_grid_spacing">Grid spacing: %1$d dp</string>
+
+    <string name="overlays_image_title">Image Widget (Logo/Watermark)</string>
+    <string name="overlays_image_desc">Display an image on the stream — logo, watermark, or overlay. Select image via SAF picker (URI set via text field).</string>
+    <string name="overlays_image_enabled">Show image widget</string>
+    <string name="overlays_image_uri">Image URI</string>
+    <string name="overlays_image_size">Image size: %1$d dp</string>
+    <string name="overlays_image_opacity">Opacity: %1$d%%</string>
+
+    <string name="overlays_qr_title">QR Code Widget</string>
+    <string name="overlays_qr_desc">Display a QR code for donations, social profiles, or any link over the streaming preview. The code is generated locally; the content is not sent to a QR service.</string>
+    <string name="overlays_qr_enabled">Show QR code</string>
+    <string name="overlays_qr_content">Link or text</string>
+    <string name="overlays_qr_content_hint">https://example.com/donate</string>
+    <string name="overlays_qr_size">QR code size: %1$d dp</string>
+    <string name="overlays_qr_opacity">QR code opacity: %1$d%%</string>
+
+    <string name="overlays_slideshow_title">Slideshow widget</string>
+    <string name="overlays_slideshow_desc">Rotate local images automatically as a stream overlay.</string>
+    <string name="overlays_slideshow_enabled">Enable slideshow</string>
+    <string name="overlays_slideshow_uris">Image URIs</string>
+    <string name="overlays_slideshow_uris_hint">One content URI per line or separated by semicolons</string>
+    <string name="overlays_slideshow_interval">Image change: %1$d s</string>
+    <string name="overlays_slideshow_size">Size: %1$d dp</string>
+    <string name="overlays_battery_title">Battery Display</string>
+    <string name="overlays_battery_desc">Shows battery status as an overlay on the streaming preview. A warning is displayed when the battery is low.</string>
+    <string name="overlays_battery_enabled">Show battery display</string>
+    <string name="overlays_battery_show_icon">Show charging icon</string>
+    <string name="overlays_battery_show_percent">Show percentage</string>
+    <string name="overlays_battery_threshold">Low battery threshold: %1$d%%</string>
+
+    <!-- ===== Pomodoro timer (SettingsPomodoroScreen.kt) ===== -->
+    <string name="pomodoro_title">Pomodoro timer</string>
+    <string name="pomodoro_desc">Scene widget with work/break phases, automatic cycling and a session counter. A widget shares its timer across its assigned scenes.</string>
+    <string name="pomodoro_work_minutes">Work session: %1$d min</string>
+    <string name="pomodoro_break_minutes">Break: %1$d min</string>
+
+    <!-- ===== Remote & Privacy (SettingsRemotePrivacyScreen.kt) ===== -->
+    <string name="remote_section_title">Web remote control</string>
+    <string name="remote_reachable_desc">Reachable on the same Wi-Fi at http://&lt;DEVICE-IP&gt;:%1$d/status — actions via Authorization: Bearer &lt;token&gt;.</string>
+    <string name="remote_fallback_port_desc">Fallback port active: port 8080 was taken (e.g. by another app). The remote control listens on port %1$d — use this port for scripts/firewall rules.</string>
+    <string name="agent_title">USB control</string>
+    <string name="agent_description">Temporary access over an authorized USB connection. The session expires after 30 minutes.</string>
+    <string name="agent_scope_read">Read settings and status</string>
+    <string name="agent_scope_configure">Change settings</string>
+    <string name="agent_scope_live">Control the stream and camera</string>
+    <string name="agent_scope_obs">Control OBS</string>
+    <string name="agent_scope_credentials">Change credentials</string>
+    <string name="agent_scope_diagnostics">Read redacted logs</string>
+    <string name="agent_scope_preview">Capture the composed preview</string>
+    <string name="agent_start">Start USB session</string>
+    <string name="agent_stop">Revoke session</string>
+    <string name="agent_port">USB port %1$d</string>
+    <string name="agent_error">Could not change the agent session.</string>
+    <string name="remote_token_label">Remote token</string>
+    <string name="remote_token_loading">Loading token…</string>
+    <string name="remote_permission_button">Allow LAN access for remote control</string>
+    <string name="privacy_section_title">Privacy &amp; error reports</string>
+    <string name="remote_control_autostart_toggle">Start web remote control automatically</string>
+    <string name="remote_control_autostart_desc">Starts the LAN server on app launch (default: on). Off = no server bind at startup – useful if the port is already in use (on older versions the app crashed at startup when port 8080 was taken) or if you do not use the remote control. A server that is already running is not affected.</string>
+    <string name="privacy_sentry_toggle">Send error reports (Sentry)</string>
+    <string name="privacy_sentry_desc">Sends error reports to Sentry on crashes (default: on). No screenshots are taken; device/IP information is disabled. On an error, a recording of the last ~30 seconds is attached as well (text and images are masked) — without an error nothing is recorded. Off = nothing is transmitted to Sentry. Details: PRIVACY.md in the repository.</string>
+
+    <!-- ===== About & Updates (SettingsAboutScreen.kt) ===== -->
+    <string name="about_version">Version %1$s</string>
+    <string name="about_update_available">⬆ Update available: %1$s</string>
+    <string name="about_up_to_date">· up to date</string>
+    <string name="about_open_button">About Vivid &amp; Updates</string>
+
+    <!-- ===== Chat Bot & AI (SettingsChatBotScreen.kt) ===== -->
+    <string name="chatbot_section_title">Chat bot (AI)</string>
+    <string name="chatbot_section_desc">Automatic bot in the Twitch chat: either deterministic chat commands (like Moblin\'s bot) or an AI that decides on its own. All fields can be configured here — details: docs/ai-chat-bot.md.</string>
+    <string name="chatbot_enabled">Enable chat bot</string>
+    <string name="chatbot_mode_title">Mode</string>
+    <string name="chatbot_mode_command">Bot (like Moblin)</string>
+    <string name="chatbot_mode_autonomous">AI autonomous</string>
+    <string name="chatbot_mode_command_desc">Bot like Moblin: only reacts to commands like !help, !uptime, !tts and !bot — no LLM needed, works without an AI key.</string>
+    <string name="chatbot_mode_autonomous_desc">The AI decides on its own: the LLM evaluates every (allowed) message and decides whether and how to answer — including deliberately staying silent.</string>
+    <string name="chatbot_account_title">Bot account &amp; LLM</string>
+    <string name="chatbot_login_label">Bot login (Twitch, without @)</string>
+    <string name="chatbot_oauth_label">Twitch OAuth token (user:read:chat + user:write:chat)</string>
+    <string name="chatbot_api_base_url_label">LLM API base URL (OpenAI-compatible)</string>
+    <string name="chatbot_api_key_label">LLM API key</string>
+    <string name="chatbot_model_label">LLM model</string>
+    <string name="chatbot_system_prompt_label">System prompt (optional)</string>
+    <string name="chatbot_behavior_title">Bot behavior</string>
+    <string name="chatbot_cooldown_label">Reply cooldown (seconds, 0 = off)</string>
+    <string name="chatbot_mentions_only">Only reply to mentions</string>
+    <string name="chatbot_max_per_minute_label">Max replies per minute (0 = unlimited)</string>
+    <string name="chatbot_limits_desc">Limits (0 = off/unlimited) — cooldown and cap apply per viewer (work on all platforms: Twitch, Kick, YouTube …); moderators bypass the per-viewer limits. The hourly budget caps LLM costs globally.</string>
+    <string name="chatbot_preset_title">Preset (quick start)</string>
+    <string name="chatbot_preset_custom">Custom</string>
+    <string name="chatbot_per_viewer_cooldown_label">Per-viewer cooldown (seconds, 0 = off)</string>
+    <string name="chatbot_per_viewer_max_label">Max replies per viewer (per stream, 0 = unlimited)</string>
+    <string name="chatbot_budget_label">Cost budget: max replies per hour (0 = unlimited)</string>
+    <string name="chatbot_usage_title">Live usage</string>
+    <string name="chatbot_usage_per_hour">Replies this hour: %1$s</string>
+    <string name="chatbot_usage_no_budget">(no budget)</string>
+    <string name="chatbot_usage_per_stream">Replies this stream: %1$d</string>
+    <string name="chatbot_usage_top_viewers">Top viewers: %1$s</string>
+    <string name="chatbot_usage_hint">Only shown while the bot is active — counters reset at stream end.</string>
+    <string name="chatbot_coexistence_title">Coexistence with other bots</string>
+    <string name="chatbot_coexistence_desc">Running alongside another tool\'s bot (e.g. Rivulet) in the same channel, collisions can be avoided: ignore other bots and narrow the command scope so both don\'t answer the same !-commands.</string>
+    <string name="chatbot_ignore_bots_label">Ignore other bots (logins, comma-separated)</string>
+    <string name="chatbot_scope_title">Command scope</string>
+    <string name="chatbot_scope_all">All !-commands</string>
+    <string name="chatbot_scope_mention">Only mentions</string>
+    <string name="chatbot_scope_prefix">Own prefix</string>
+    <string name="chatbot_scope_all_desc">Every !-command is answered (default, like Moblin\'s bot).</string>
+    <string name="chatbot_scope_mention_desc">Only commands that address the bot directly (e.g. @vividbot !help) — generic commands stay with the other bot.</string>
+    <string name="chatbot_scope_prefix_desc">Only commands with your own prefix (e.g. !v!help) — generic commands stay with the other bot.</string>
+    <string name="chatbot_prefix_label">Own command prefix (e.g. v → !v!help)</string>
+    <string name="chatbot_owner_title">Owner access (streamer only)</string>
+    <string name="chatbot_owner_desc">Only you (and listed logins) can use the owner commands !start, !stop, !diag and !ask during an active stream — viewers only see a hint. The channel owner is automatically an owner (broadcaster badge, only honored in the configured channel — foreign badges from shared-chat sessions don\'t count); add extra logins here, e.g. your second account.</string>
+    <string name="chatbot_owner_logins_label">Owner logins (comma-separated, without @)</string>
+    <string name="chatbot_owner_llm_desc">Owner AI (optional, exclusive to streamer commands): !ask and the diagnosis recommendations of !diag run through this endpoint. Without a dedicated owner AI the commands fall back to the normal bot AI (only if that is also missing, !diag returns the checklist directly and !ask a hint).</string>
+    <string name="chatbot_owner_llm_url_label">Owner LLM API base URL (OpenAI-compatible)</string>
+    <string name="chatbot_owner_llm_key_label">Owner LLM API key</string>
+    <string name="chatbot_owner_llm_model_label">Owner LLM model</string>
+    <string name="chatbot_owner_source_label">AI source for owner commands: %1$s</string>
+    <string name="owner_source_owner">dedicated owner AI (exclusive)</string>
+    <string name="owner_source_owner_desc">!ask/!diag run through the configured owner LLM endpoint — viewer messages never reach it.</string>
+    <string name="owner_source_viewer_fallback">viewer AI (fallback)</string>
+    <string name="owner_source_viewer_fallback_desc">No dedicated owner AI configured — the commands use the normal bot AI with the owner context.</string>
+    <string name="owner_source_deterministic">deterministic (without AI)</string>
+    <string name="owner_source_deterministic_desc">Neither owner nor viewer AI configured — !diag returns the checklist directly, !ask a hint.</string>
+    <string name="chatbot_owner_whisper">Reply privately (Whisper)</string>
+    <string name="chatbot_owner_whisper_desc">Owner replies (!start/!stop/!diag/!ask) arrive via Twitch Whisper instead of the public chat. This requires the bot token to have the user:manage:whispers scope and the Twitch app client ID below; if the whisper fails (e.g. the recipient blocks strangers), the bot replies publicly.</string>
+    <string name="chatbot_client_id_label">Twitch app client ID (for Whisper)</string>
+    <string name="chatbot_media_desc">Media commands (!song / !next / !pause / !play / !prev) control the active music player — for that Vivid needs notification access (it does not read notifications).</string>
+    <string name="chatbot_notification_access_button">Enable notification access</string>
+
+    <!-- Profanity filter (!ask) -->
+    <string name="chatbot_profanity_title">Profanity filter (!ask)</string>
+    <string name="chatbot_profanity_desc">Blocks profanity, slurs and hostile language in !ask messages before the AI is called. Based on Twitch AutoMod, Kick and YouTube categories.</string>
+    <string name="chatbot_profanity_enabled">Filter enabled</string>
+    <string name="chatbot_profanity_categories">Active categories</string>
+    <string name="chatbot_profanity_cat_slurs">Slurs / hateful language</string>
+    <string name="chatbot_profanity_cat_sexual">Sexually explicit</string>
+    <string name="chatbot_profanity_cat_hostility">Aggression / threats</string>
+    <string name="chatbot_profanity_cat_profanity">General profanity</string>
+    <string name="chatbot_profanity_custom_words">Custom blocked words</string>
+    <string name="chatbot_profanity_custom_words_hint">e.g. banword1, banword2</string>
+    <string name="chatbot_profanity_custom_words_desc">Additional words (comma-separated) that the filter should detect — on top of the base list.</string>
+    <string name="chatbot_profanity_excluded_words">Excluded words</string>
+    <string name="chatbot_profanity_excluded_words_hint">e.g. butt, mass, classes</string>
+    <string name="chatbot_profanity_excluded_words_desc">Words (comma-separated) that the filter should ignore — for false positives (e.g. English words like "ass", "damn").</string>
+
+    <!-- Chat bot quick-start presets (ChatBotLimitPreset.kt) -->
+    <string name="preset_locker">Relaxed</string>
+    <string name="preset_balanced">Balanced</string>
+    <string name="preset_strict">Strict</string>
+
+    <!-- ===== Camera Controls (SettingsCameraScreen.kt) ===== -->
+    <string name="camera_section_title">Camera Controls</string>
+    <string name="camera_section_desc">Focus, lenses, zoom, stabilization and front camera mirroring</string>
+    <string name="camera_focus_title">Focus</string>
+    <string name="camera_focus_desc">Set the focus distance manually — 0 = infinity (landscape), 10 = macro (close-up).</string>
+    <string name="camera_focus_far">Infinity</string>
+    <string name="camera_focus_near">Macro</string>
+    <string name="camera_focus_not_supported">Manual focus is not supported on this device.</string>
+    <string name="camera_lens_title">Lens</string>
+    <string name="camera_lens_desc">Select the camera lens — availability depends on the device.</string>
+
+    <!-- ===== Logs & Diagnostics (SettingsLogsScreen.kt) ===== -->
+    <string name="logs_redacted_note">The app logs of the configured retention period (daily rotation). Stream keys, passwords and tokens are automatically redacted — sensitive data never leaves the device in plain text.</string>
+    <string name="logs_empty">No logs yet — start a stream or use the app to collect entries.</string>
+    <string name="logs_cleared">Logs cleared</string>
+    <string name="logs_empty_reset_filters">Reset filters</string>
+    <string name="logs_empty_reload">Refresh</string>
+    <string name="undo_action">Undo</string>
+    <string name="scene_deleted">Scene “%1$s” deleted</string>
+    <string name="widget_deleted">Widget “%1$s” removed</string>
+    <string name="logs_copy">Copy</string>
+    <string name="logs_share">Share</string>
+    <string name="logs_copied">Logs copied</string>
+    <string name="logs_clip_label">Vivid Logs</string>
+    <string name="logs_share_subject">Vivid app logs</string>
+    <string name="logs_retention_title">Retention (days)</string>
+    <string name="logs_retention_days_unit">days</string>
+    <string name="logs_retention_hint">Logs rotate daily; older entries are deleted after this period.</string>
+    <string name="logs_search_label">Search</string>
+    <string name="logs_search_hint">Search messages …</string>
+    <string name="logs_search_clear">Clear search</string>
+    <string name="logs_filter_all">All</string>
+    <string name="logs_filter_errors">Errors &amp; crashes</string>
+    <string name="logs_crash_badge">CRASH</string>
+    <string name="logs_crash_summary" tools:ignore="PluralsCandidate">%1$d crashes in the last %2$d days</string>
+    <string name="logs_today">Today</string>
+    <string name="logs_yesterday">Yesterday</string>
+    <!-- ===== Encoder presets (4K/60fps + HEVC, v0.6.0 bucket) ===== -->
+    <string name="encoder_preset_title">Encoder (resolution &amp; codec)</string>
+    <string name="encoder_preset_desc">Choose the stream resolution and frame rate. 4K/60 requires a powerful device and plenty of upload bandwidth; if it stutters, pick a smaller preset. HEVC (H.265) is only used when the hardware supports it.</string>
+    <string name="encoder_auto_fallback">Automatically soften unsupported combinations (fall back to H.264/lower resolution)</string>
+    <string name="encoder_codec_auto">Auto (HEVC when possible)</string>
+    <string name="encoder_codec_h264">H.264</string>
+    <string name="encoder_codec_h265">H.265 (HEVC)</string>
+    <string tools:ignore="Typos" name="encoder_codec_av1">AV1 (experimental)</string>
+    <string name="adaptive_bitrate">Automatically adapt bitrate to the connection</string>
+
+    <!-- Subtitles (speech-to-text overlay, PARITY row 143) -->
+    <string name="overlays_subtitles_title">Subtitles (speech-to-text)</string>
+    <string name="overlays_subtitles_desc">Recognizes speech via the microphone and shows it live as subtitles over the preview. Requires the microphone permission; does not work on devices without a recognition service.</string>
+    <string name="overlays_subtitles_enabled">Show live subtitles</string>
+
+    <!-- A11y: state descriptions for the encoder controls (TalkBack) -->
+    <string name="a11y_selected">Selected</string>
+    <string name="a11y_not_selected">Not selected</string>
+    <string name="a11y_switch_on">On</string>
+    <string name="a11y_switch_off">Off</string>
+
+    <!-- Applied capture path and measured output, separate from the requested preset. -->
+    <string name="camera_mode_title">Camera mode</string>
+    <string name="camera_mode_standard">Standard</string>
+    <string name="camera_mode_experimental">60 FPS — experimental</string>
+    <string name="camera_mode_description">Alternative capture with GL filters and overlays. Higher load; camera controls are limited while the experimental mode is running.</string>
+    <string name="camera_mode_locked">Change only before starting a recording or stream.</string>
+    <string name="camera_mode_unsupported">Unavailable for the selected camera, resolution or codecs.</string>
+    <string name="camera_mode_applied">Applied mode: %1$s</string>
+    <string name="camera_mode_fps_pending">Measured FPS: awaiting frames</string>
+    <string name="camera_mode_measured_fps">Measured FPS: %1$d</string>
+    <string name="camera_mode_fallback_unsupported">60 FPS capture is unsupported. Using standard mode.</string>
+    <string name="camera_mode_fallback_preparation">60 FPS preparation failed. Using standard mode.</string>
+    <string name="camera_mode_capture_failed">Experimental camera failed. Recording and stream stopped.</string>
+    <string name="camera_mode_recording_failed">Recording could not start.</string>
+    <string name="camera_device_fallback">Camera configuration failed. Restarting camera with the standard profile (720p, 30 FPS).</string>
+    <string name="camera_device_failed">Camera unavailable. Check whether another app is using the camera.</string>
+    <string name="camera_mode_preparing">Preparing 60 FPS camera…</string>
+    <string name="stream_create">Create stream</string>
+    <string name="stream_choose_type">Choose stream type</string>
+    <string name="stream_name">Stream name</string>
+    <string name="stream_video">Video</string>
+    <string name="stream_fps">Frame rate</string>
+    <string name="stream_llb">Low-light boost (LLB)</string>
+    <string name="stream_bitrate">Bitrate</string>
+    <string name="stream_keyframe">Keyframe interval</string>
+    <string name="stream_obs_remote">OBS remote control</string>
+    <string name="stream_fps_value">%1$d FPS</string>
+    <string name="stream_bitrate_value">%1$d Mbps</string>
+    <string name="stream_keyframe_value">%1$d s</string>
+    <string name="stream_save_failed">Could not save. Please try again.</string>
+    <string name="stream_reorder">Reorder %1$s (touch and hold)</string>
+    <string name="stream_move_up">Move up</string>
+    <string name="stream_move_down">Move down</string>
+    <string name="camera_zoom_title">Zoom</string>
+    <string name="camera_zoom_speed">Speed</string>
+    <string name="camera_zoom_rear_presets">Rear camera presets</string>
+    <string name="camera_zoom_front_presets">Front camera presets</string>
+    <string name="camera_zoom_create">Create preset</string>
+    <string name="camera_zoom_edit">Edit preset</string>
+    <string name="camera_zoom_value">Zoom ratio</string>
+    <string name="camera_zoom_ratio">%1$sx</string>
+    <string name="camera_zoom_value_hint">Unique value between 0.1 and 100.</string>
+    <string name="camera_zoom_delete">Delete preset</string>
+    <string name="camera_zoom_settings_hint">Higher speed gives a faster transition between zoom presets. Changes are saved immediately.</string>
+    <string name="camera_stabilization_title">Stabilization</string>
+    <string name="camera_stabilization_off">Off</string>
+    <string name="camera_stabilization_standard">Standard</string>
+    <string name="camera_stabilization_cinematic">Cinematic</string>
+    <string name="camera_stabilization_hint">Standard: optical, otherwise electronic. Cinematic: electronic with cropping. Availability depends on the active camera.</string>
+    <string name="camera_mirror_front">Mirror front camera</string>
+    <string name="camera_zoom_reorder">Reorder zoom preset %1$s</string>
+    <string name="camera_zoom_reorder_hint">Touch and hold a preset’s handle to drag it. The order is saved on release.</string>
+    <string name="cat_overlays_desc">Scenes, sources and shared widgets</string>
+    <string name="scene_widget_scene_management">Scene controls</string>
+    <string name="scene_widget_library">Widgets</string>
+    <string name="scene_widget_library_hint">Enabling, disabling or deleting a widget here affects every scene where it is used.</string>
+    <string name="scene_widget_add_scene">Add scene</string>
+    <string name="scene_widget_add">Add widget</string>
+    <string name="scene_widget_add_existing">Add from widgets</string>
+    <string name="scene_widget_scene_widgets">Scene widgets</string>
+    <string name="scene_widget_scene_widgets_hint">Tap a widget to adjust its position in this scene.</string>
+    <string name="scene_widget_create_first">Create a widget in the library first.</string>
+    <string name="scene_widget_browser">Browser</string>
+    <string name="scene_widget_name">Widget name</string>
+    <string name="scene_widget_url">Page URL (HTTPS)</string>
+    <string name="scene_widget_page_width">Page width (px)</string>
+    <string name="scene_widget_page_height">Page height (px)</string>
+    <string name="scene_widget_activate">Activate scene</string>
+    <string name="scene_widget_active">Active scene</string>
+    <string name="scene_widget_source">Source: %1$s</string>
+    <string name="scene_widget_camera_front">Front camera (%1$s)</string>
+    <string name="scene_widget_camera_back">Back camera (%1$s)</string>
+    <string name="scene_widget_camera_other">Camera (%1$s)</string>
+    <string name="scene_widget_camera_default">Camera</string>
+    <string name="scene_widget_screen">Screen capture</string>
+    <string name="scene_widget_empty">Empty source</string>
+    <string name="scene_widget_replay">Replay</string>
+    <string name="scene_widget_layout">Layout</string>
+    <string name="scene_widget_layout_hint">Drag the widget or set its position in percent.</string>
+    <string name="scene_widget_save_layout">Save layout</string>
+    <string name="scene_widget_load_layout">Load layout</string>
+    <string name="scene_widget_numeric">Numeric values</string>
+    <string name="scene_widget_x">Horizontal: %1$d%%</string>
+    <string name="scene_widget_y">Vertical: %1$d%%</string>
+    <string name="scene_widget_scale">Scale: %1$d%%</string>
+    <string name="scene_widget_reorder">Reorder %1$s</string>
+    <string name="scene_widget_delete">Delete</string>
+    <string name="scene_widget_shared_settings">Shared widget settings</string>
+    <string name="scene_widget_shared_hint">Content changes apply to every scene; this layout applies only to this scene.</string>
+    <string name="scene_widget_anchor">Anchor row %1$d, column %2$d</string>
+    <string name="scene_widget_show_in_scenes">Show in scenes</string>
+    <string name="scene_widget_show_in_scenes_hint">The selection applies when you save. Turning a scene off here keeps its position and scale. The scene and widget must also be enabled.</string>
+    <string name="scene_widget_no_scenes">No scenes yet. Add a scene in the previous menu.</string>
+    <string name="pomodoro_controls_hint">Save and start applies the current values. Changing durations resets the timer. Switching scenes does not pause it.</string>
+    <string name="appearance_orientation_title">Operating mode</string>
+    <string name="appearance_orientation_portrait">Portrait</string>
+    <string name="appearance_orientation_landscape">Landscape</string>
+    <string name="appearance_orientation_desc">Main screen and streamed camera orientation: 9:16 or 16:9. Menus follow device rotation.</string>
+    <string name="local_overlays_title">Local overlays</string>
+    <string name="local_overlays_manage">Configure overlays</string>
+    <string name="local_overlays_description">System overlays shown only on your screen. They are not included in the broadcast. Changes are saved immediately.</string>
+    <string name="local_overlays_zoom">Zoom controls</string>
+    <string name="local_overlays_fps">FPS counter</string>
+    <string name="local_overlays_bitrate">Bitrate</string>
+    <string name="local_overlays_duration">Stream duration</string>
+    <string name="local_overlays_scenes">Scene selector</string>
+    <string name="settings_ui_mode_title">Interface mode</string>
+    <string name="settings_ui_mode_easy">Easy</string>
+    <string name="settings_ui_mode_studio">Studio</string>
+    <string name="settings_ui_mode_easy_desc">Only the camera preview, Go Live, and stream destination. Scenes, sources, and OBS controls stay hidden.</string>
+    <string name="settings_ui_mode_studio_desc">Full control with scenes, sources, overlays, and OBS remote control.</string>
+    <string name="cat_streaming_easy_title">Streaming</string>
+    <string name="obs_qr_label">Import from QR code (paste content)</string>
+    <string name="obs_qr_import_button">Import</string>
+</resources>

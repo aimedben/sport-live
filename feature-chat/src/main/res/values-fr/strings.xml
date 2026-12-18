@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Overlay de chat au-dessus de l'aperçu du stream (ui/ChatOverlay.kt) -->
+    <string name="chat_overlay_not_configured">Overlay de chat : non configuré (login du bot + jeton + ID client dans les paramètres)</string>
+    <string name="chat_overlay_connecting">Connexion…</string>
+    <string name="chat_overlay_channel">Chat : %1$s</string>
+    <!-- Alertes d'événement (follow/abonnement/raid) dans l'overlay de chat (ui/ChatOverlay.kt) -->
+    <string name="chat_alert_follow">🔔 %1$s suit maintenant !</string>
+    <string name="chat_alert_subscribe">🎉 %1$s s\'abonne (%2$s)</string>
+    <string name="chat_alert_subscribe_plain">🎉 %1$s s\'abonne</string>
+    <string name="chat_alert_sub_gift">" · cadeau de %1$s"</string>
+    <plurals name="chat_alert_gift">
+        <item quantity="one">🎁 %1$s offre %2$d abonnement</item>
+        <item quantity="many">🎁 %1$s offre %2$d abonnements</item>
+        <item quantity="other">🎁 %1$s offre %2$d abonnements</item>
+    </plurals>
+    <plurals name="chat_alert_gift_anonymous">
+        <item quantity="one">🎁 Anonyme offre %1$d abonnement</item>
+        <item quantity="many">🎁 Anonyme offre %1$d abonnements</item>
+        <item quantity="other">🎁 Anonyme offre %1$d abonnements</item>
+    </plurals>
+    <plurals name="chat_alert_gift_cumulative">
+        <item quantity="one">" · %1$d au total"</item>
+        <item quantity="many">" · %1$d au total"</item>
+        <item quantity="other">" · %1$d au total"</item>
+    </plurals>
+    <string name="chat_alert_resub">🔁 %1$s prolonge (%2$s) — mois %3$d</string>
+    <string name="chat_alert_resub_plain">🔁 %1$s prolonge — mois %2$d</string>
+    <string name="chat_alert_resub_streak">" · série de %1$d mois"</string>
+    <plurals name="chat_alert_raid">
+        <item quantity="one">⚔️ Raid de %1$s (%2$d spectateur)</item>
+        <item quantity="many">⚔️ Raid de %1$s (%2$d spectateurs)</item>
+        <item quantity="other">⚔️ Raid de %1$s (%2$d spectateurs)</item>
+    </plurals>
+    <string name="chat_alert_hype_train">🚂 Hype Train niveau %1$d — %2$d/%3$d</string>
+    <string name="chat_alert_hype_train_active">🚂 Hype Train actif</string>
+    <string name="chat_alert_hype_train_end">🚂 Hype Train niveau %1$d terminé</string>
+
+    <!-- Session de chat partagé (Twitch « Stream Together ») : indication discrète -->
+    <string name="chat_shared_chat_active">🔗 Chat partagé avec %1$s</string>
+    <plurals name="chat_shared_chat_active_host">
+        <item quantity="one">🔗 Chat partagé — %1$d chaîne</item>
+        <item quantity="many">🔗 Chat partagé — %1$d chaînes</item>
+        <item quantity="other">🔗 Chat partagé — %1$d chaînes</item>
+    </plurals>
+    <!-- Intégration du canal Twitch : erreurs localisées (TwitchChannelViewModel/TwitchChannelClient),
+         visibles dans les réglages et l'écran de streaming -->
+    <string name="twitch_channel_error_not_configured">Le canal Twitch n\'est pas entièrement configuré.</string>
+    <string name="twitch_channel_error_load_failed">Les informations du canal Twitch n\'ont pas pu être chargées.</string>
+    <string name="twitch_channel_error_save_failed">Les informations du canal Twitch n\'ont pas pu être enregistrées.</string>
+    <string name="twitch_channel_error_client_not_configured">Le canal Twitch n\'est pas configuré. Le canal, le jeton OAuth et l\'ID client sont requis.</string>
+    <string name="twitch_channel_error_viewer_count_failed">Le nombre de téléspectateurs Twitch n\'a pas pu être chargé.</string>
+    <string name="twitch_channel_error_channel_resolve_failed">Le canal Twitch %1$s n\'a pas pu être résolu.</string>
+    <string name="twitch_channel_error_empty_fields">Le titre et la catégorie ne peuvent pas être tous les deux vides.</string>
+    <string name="twitch_channel_error_category_not_found">La catégorie Twitch "%1$s" est introuvable.</string>
+    <string name="twitch_channel_error_category_search_failed">La recherche de catégorie Twitch a échoué.</string>
+    <string name="twitch_channel_error_http_401">Authentification Twitch échouée (401). Vérifiez le jeton OAuth ou l\'ID client.</string>
+    <string name="twitch_channel_error_http_403">Twitch a refusé la requête (403). Le scope channel:manage:broadcast est requis pour les modifications.</string>
+    <string name="twitch_channel_error_http_429">Limite de débit Twitch atteinte (429).</string>
+    <string name="twitch_channel_error_http">Requête Twitch échouée (HTTP %1$s).</string>
+</resources>

@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sports Live Studio</string>
+
+    <!-- Écran À propos (ui/about/AboutScreen.kt) -->
+    <string name="about_title">À propos de Vivid</string>
+    <string name="about_back">Retour</string>
+    <string name="about_source_desc">Vous avez installé cette version via les versions GitHub. Obtainium installe les mises à jour automatiquement — détails dans le README, section « Installation ».</string>
+    <string name="about_version_line">Version %1$s · Build %2$s</string>
+    <string name="about_obtainium_note">Après une mise à jour Obtainium, le nouveau numéro de version s\'affiche ici.</string>
+    <string name="about_updates_title">Mises à jour</string>
+    <string name="about_checking">Recherche de mises à jour…</string>
+    <string name="about_check_button">Rechercher des mises à jour</string>
+    <string name="about_recheck_button">Vérifier à nouveau</string>
+    <string name="about_up_to_date">Vous êtes à jour — dernière version : %1$s</string>
+    <string name="about_update_available">Mise à jour disponible : %1$s</string>
+    <string name="about_whats_new">Nouveautés</string>
+    <string name="about_release_page">Aller à la page des versions</string>
+    <string name="about_link_help">Aide &amp; guide de l\'utilisateur</string>
+    <string name="about_link_releases">Versions GitHub</string>
+    <string name="about_link_changelog">Journal des modifications</string>
+    <string name="about_link_privacy">Politique de confidentialité</string>
+    <string name="about_link_repo">Code source sur GitHub</string>
+    <string name="about_link_open">Ouvrir %1$s</string>
+
+    <!-- Écran d'aide (ui/help/HelpScreen.kt) -->
+    <string name="help_title">Aide</string>
+    <string name="help_back">Retour</string>
+    <string name="help_quick_tips_title">Astuces rapides</string>
+    <string name="help_quick_tips_body">• Saisissez l\'URL + la clé de stream dans les paramètres, puis appuyez sur « Go Live ».\n• Le stream continue en arrière-plan (notification avec bouton Arrêter).\n• Mise au point : touchez l\'aperçu. Zoom pincé à deux doigts. Double-tap réinitialise le zoom.\n• Boutons Torche/Stabilisation/Verrouillage mise au point en haut à droite.\n• Overlay de chat : activez-le dans Paramètres → « Overlays &amp; Widgets ».\n• Les commandes du bot ne sont pas sensibles à la casse et peuvent apparaître dans le message (ex. « @vividbot !help »).\n• Les commandes OWNER (Start/Stop/Diag/Torche) ne fonctionnent que pour le streamer (liste autorisée ou propriétaire du canal ; les badges diffuseur étrangers du chat partagé ne comptent pas).</string>
+    <string name="help_bot_commands_title">Commandes du bot (référence rapide)</string>
+    <string name="help_bot_viewer">Commandes VIEWER (tous les chateurs)</string>
+    <string name="help_bot_owner">Commandes OWNER (streamer uniquement)</string>
+    <string name="help_cmd_help">Afficher les commandes disponibles</string>
+    <string name="help_cmd_uptime">Afficher la durée du stream</string>
+    <string name="help_cmd_tts">Activer/désactiver la synthèse vocale du chat</string>
+    <string name="help_cmd_song">Titre en cours (lecteur multimédia)</string>
+    <string name="help_cmd_next">Piste suivante</string>
+    <string name="help_cmd_pause">Mettre la lecture en pause</string>
+    <string name="help_cmd_play">Reprendre la lecture</string>
+    <string name="help_cmd_prev">Piste précédente</string>
+    <string name="help_cmd_bot">Afficher les infos du bot</string>
+    <string name="help_cmd_start">Démarrer le stream</string>
+    <string name="help_cmd_stop">Arrêter le stream</string>
+    <string name="help_cmd_diag">Diagnostic : état, OBS, vérifications de config</string>
+    <string name="help_cmd_ask">Poser une question à l\'IA Owner</string>
+    <string name="help_cmd_testalert">Alerte de test pour l\'overlay (follow|sub|gift|resub|raid|hype)</string>
+    <string name="help_cmd_torch">Basculer la lampe torche</string>
+    <string name="help_cmd_ban">Bannir un spectateur</string>
+    <string name="help_cmd_timeout">Exclure temporairement un spectateur (5 min par défaut)</string>
+    <string name="help_cmd_delete">Supprimer les messages récents</string>
+    <string name="help_cmd_vote">Voter dans le sondage actif</string>
+    <string name="help_cmd_fix">Corriger les problèmes auto-corrigibles</string>
+    <string name="help_cmd_filter">Basculer/afficher le filtre vidéo</string>
+    <string name="help_cmd_boost">Basculer le boost faible luminosité</string>
+    <string name="help_cmd_battery">Afficher le niveau de batterie</string>
+    <string name="help_cmd_lut">Changer de preset LUT 3D</string>
+    <string name="help_cmd_colorspace">Changer d\'espace colorimétrique</string>
+    <string name="help_cmd_poll">Lancer un sondage (question | option A | option B)</string>
+    <string name="help_cmd_pollend">Terminer le sondage actif et afficher les résultats</string>
+    <string name="help_docs_title">Documentation</string>
+    <string name="help_link_guide_de">📖 Guide de l\'utilisateur (allemand)</string>
+    <string name="help_link_guide_en">📖 Guide de l\'utilisateur (anglais)</string>
+    <string name="help_link_bot_doc">🤖 Documentation du bot IA</string>
+    <string name="help_link_faq">❓ FAQ &amp; Dépannage</string>
+    <string name="help_link_open">Ouvrir %1$s</string>
+    <string name="help_support_title">Support</string>
+    <string name="help_support_body">Un bug ou une demande de fonctionnalité ? Ouvrez un ticket sur GitHub — vos retours sont les bienvenus !</string>
+    <string name="help_link_issues">Tickets GitHub</string>
+    <string name="help_owner_commands_title">Commandes owner (Raccourcis)</string>
+    <string name="help_owner_commands_body">Raccourcis pour le streamer (uniquement owner) : !start/!stop, !diag/!status, !ask &lt;question&gt;, !fix, !filter, !boost, !battery, !lut, !colorspace, !poll/!vote/!pollend, !ban/!timeout/!delete. Référence complète : aide intégrée (interne) et docs/ai-chat-bot.md.</string>
+    <string name="help_docs_placeholder">Note : cette aide est générée à partir du catalogue des commandes — si une commande manque, ajoutez-la dans le code / BotCommandProcessor / catalogue, pas seulement ici.</string>
+
+    <!-- Service d'avant-plan de streaming (StreamingServiceSupport.kt) -->
+    <string name="notif_channel_name">Stream en direct</string>
+    <string name="notif_title_live">Vivid diffuse en direct</string>
+    <string name="notif_title_failed">Échec du stream</string>
+    <string name="notif_title_preparing">Préparation du stream…</string>
+    <string name="notif_text_streaming">Le stream en direct continue en arrière-plan — appuyez pour arrêter.</string>
+    <string name="notif_text_failed">La connexion a échoué (%1$s) — appuyez pour arrêter.</string>
+    <string name="notif_text_preparing">Le stream continue en arrière-plan — appuyez pour arrêter.</string>
+    <string name="notif_channel_desc">Affiche l\'état du stream en direct tant que Vivid diffuse.</string>
+    <string name="notif_stop_action">Arrêter le stream</string>
+    <string name="app_logo_content_desc">Logo de l\'application de streaming Vivid</string>
+    <string name="crash_diag_title">Problèmes de démarrage de Vivid</string>
+    <string name="crash_diag_intro">Vivid n’a pas démarré deux fois de suite. Voici le dernier plantage enregistré — merci de l’envoyer au développeur (bouton de partage ci-dessous).</string>
+    <string name="crash_diag_empty">Aucun plantage enregistré trouvé.</string>
+    <string name="crash_diag_version">Version : %1$s (build %2$d)</string>
+    <string name="crash_diag_copy">Copier dans le presse-papiers</string>
+    <string name="crash_diag_copied">Plantage copié</string>
+    <string name="crash_diag_share">Partager le rapport de plantage</string>
+    <string name="crash_diag_retry">Essayer un démarrage complet</string>
+
+    <!-- Minuteur Pomodoro (ui/pomodoro/PomodoroScreen.kt) -->
+    <string name="notif_scene_capture_title">Capture de scène active</string>
+    <string name="notif_scene_capture_text">Capture d’écran pour la prévisualisation de scène</string>
+</resources>

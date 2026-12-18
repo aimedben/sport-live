@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sports Live Studio</string>
+
+    <!-- About screen (ui/about/AboutScreen.kt) -->
+    <string name="about_title">About Vivid</string>
+    <string name="about_back">Back</string>
+    <string name="about_source_desc">You installed this version from the GitHub releases. Obtainium installs updates automatically — details in the README under "Installation".</string>
+    <string name="about_version_line">Version %1$s · Build %2$s</string>
+    <string name="about_obtainium_note">After an Obtainium update the new version number appears here.</string>
+    <string name="about_updates_title">Updates</string>
+    <string name="about_checking">Checking for updates…</string>
+    <string name="about_check_button">Check for updates</string>
+    <string name="about_recheck_button">Check again</string>
+    <string name="about_up_to_date">You are up to date — latest version: %1$s</string>
+    <string name="about_update_available">Update available: %1$s</string>
+    <string name="about_whats_new">"What's new"</string>
+    <string name="about_release_page">Open release page</string>
+    <string name="about_link_help">Help &amp; User Guide</string>
+    <string name="about_link_releases">GitHub Releases</string>
+    <string name="about_link_changelog">Changelog</string>
+    <string name="about_link_privacy">Privacy Policy</string>
+    <string name="about_link_repo">Source code on GitHub</string>
+    <string name="about_link_open">Open %1$s</string>
+
+    <!-- Help screen (ui/help/HelpScreen.kt) -->
+    <string name="help_title">Help</string>
+    <string name="help_back">Back</string>
+    <string name="help_quick_tips_title">Quick Tips</string>
+    <string name="help_quick_tips_body">• Enter your stream URL + key in Settings, then tap "Go Live".\n• The stream keeps running in the background (notification with Stop button).\n• Tap-to-focus: single tap on the preview. Pinch-to-zoom with two fingers. Double-tap resets zoom.\n• Torch/Stabilization/Focus-Lock buttons in the top-right.\n• Chat overlay: enable in Settings → "Overlays &amp; Widgets".\n• Bot commands are case-insensitive and can appear mid-message (e.g. "@vividbot !help").\n• OWNER commands (Start/Stop/Diag/Torch) only work for the streamer (allow-list or channel owner; foreign broadcaster badges from shared chat don\'t count).</string>
+    <string name="help_bot_commands_title">Bot Commands (Quick Reference)</string>
+    <string name="help_bot_viewer">VIEWER commands (all chatters)</string>
+    <string name="help_bot_owner">OWNER commands (streamer only)</string>
+    <string name="help_cmd_help">Show available commands</string>
+    <string name="help_cmd_uptime">Show stream duration</string>
+    <string name="help_cmd_tts">Toggle chat text-to-speech on/off</string>
+    <string name="help_cmd_song">Current track (media player)</string>
+    <string name="help_cmd_next">Next track</string>
+    <string name="help_cmd_pause">Pause playback</string>
+    <string name="help_cmd_play">Resume playback</string>
+    <string name="help_cmd_prev">Previous track</string>
+    <string name="help_cmd_bot">Show bot info</string>
+    <string name="help_cmd_start">Start the stream</string>
+    <string name="help_cmd_stop">Stop the stream</string>
+    <string name="help_cmd_diag">Diagnostics: status, OBS, config checks</string>
+    <string name="help_cmd_ask">Ask the Owner AI a question</string>
+    <string name="help_cmd_testalert">Test alert for the overlay (follow|sub|gift|resub|raid|hype)</string>
+    <string name="help_cmd_torch">Toggle the flashlight</string>
+    <string name="help_cmd_ban">Ban a viewer</string>
+    <string name="help_cmd_timeout">Timeout a viewer (default 5 min)</string>
+    <string name="help_cmd_delete">Delete recent messages</string>
+    <string name="help_cmd_vote">Vote in the active poll</string>
+    <string name="help_cmd_fix">Fix auto-fixable issues</string>
+    <string name="help_cmd_filter">Toggle/show video filter</string>
+    <string name="help_cmd_boost">Toggle low-light boost</string>
+    <string name="help_cmd_battery">Show battery level</string>
+    <string name="help_cmd_lut">Switch 3D LUT preset</string>
+    <string name="help_cmd_colorspace">Switch color space</string>
+    <string name="help_cmd_poll">Start a poll (question | option A | option B)</string>
+    <string name="help_cmd_pollend">End the active poll and show results</string>
+    <string name="help_docs_title">Documentation</string>
+    <string name="help_link_guide_de">📖 User Guide (German)</string>
+    <string name="help_link_guide_en">📖 User Guide (English)</string>
+    <string name="help_link_bot_doc">🤖 AI Chat Bot documentation</string>
+    <string name="help_link_faq">❓ FAQ &amp; Troubleshooting</string>
+    <string name="help_link_open">Open %1$s</string>
+    <string name="help_support_title">Support</string>
+    <string name="help_support_body">Found a bug or have a feature request? Open an issue on GitHub — we appreciate your feedback!</string>
+    <string name="help_link_issues">GitHub Issues</string>
+    <string name="help_owner_commands_title">Owner Commands (Shortcuts)</string>
+    <string name="help_owner_commands_body">Shortcuts for the streamer (owner-only): !start/!stop, !diag/!status, !ask &lt;question&gt;, !fix, !filter, !boost, !battery, !lut, !colorspace, !poll/!vote/!pollend, !ban/!timeout/!delete. Full reference: In-app help (internal) and docs/ai-chat-bot.md.</string>
+    <string name="help_docs_placeholder">Note: This help is generated from the command catalog — if a command is missing, add it in code / BotCommandProcessor / catalog, not only here.</string>
+
+    <!-- Streaming foreground service (StreamingServiceSupport.kt) -->
+    <string name="notif_channel_name">Live Stream</string>
+    <string name="notif_title_live">Vivid is live</string>
+    <string name="notif_title_failed">Stream failed</string>
+    <string name="notif_title_preparing">Preparing stream…</string>
+    <string name="notif_text_streaming">The live stream keeps running in the background — tap to stop.</string>
+    <string name="notif_text_failed">The connection failed (%1$s) — tap to stop.</string>
+    <string name="notif_text_preparing">The stream keeps running in the background — tap to stop.</string>
+    <string name="notif_channel_desc">Shows the live-stream status while Vivid is streaming.</string>
+    <string name="notif_stop_action">Stop stream</string>
+    <string name="app_logo_content_desc">Vivid streaming app logo</string>
+    <string name="crash_diag_title">Vivid startup problems</string>
+    <string name="crash_diag_intro">Vivid failed to start twice in a row. Below is the last stored crash — please send it to the developer (share button below).</string>
+    <string name="crash_diag_empty">No stored crash found.</string>
+    <string name="crash_diag_version">Version: %1$s (build %2$d)</string>
+    <string name="crash_diag_copy">Copy to clipboard</string>
+    <string name="crash_diag_copied">Crash copied</string>
+    <string name="crash_diag_share">Share crash report</string>
+    <string name="crash_diag_retry">Try full startup</string>
+
+    <!-- Pomodoro timer (ui/pomodoro/PomodoroScreen.kt) -->
+    <string name="notif_scene_capture_title">Scene capture active</string>
+    <string name="notif_scene_capture_text">Screen capture for the scene preview</string>
+</resources>

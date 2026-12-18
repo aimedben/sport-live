@@ -1,0 +1,324 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Streaming screen (StreamingScreen.kt) -->
+    <string name="streaming_ui_title">Прямая трансляция</string>
+    <string name="streaming_obs_content_desc">Открыть управление OBS</string>
+    <string name="streaming_settings_content_desc">Открыть настройки</string>
+    <string name="streaming_help_content_desc">Открыть справку</string>
+    <string name="streaming_start">Начать трансляцию</string>
+    <string name="streaming_preparing">Подготовка…</string>
+    <string name="streaming_stop">Остановить трансляцию</string>
+    <string name="streaming_cancel_start">Отменить запуск</string>
+    <string name="streaming_retry">Повторить попытку</string>
+    <string name="streaming_stabilization_on">Стабилизация: Вкл.</string>
+    <string name="streaming_stabilization_off">Стабилизация: Выкл.</string>
+    <string name="streaming_torch_on">Фонарик: Вкл.</string>
+    <string name="streaming_torch_off">Фонарик: Выкл.</string>
+    <string name="streaming_focus_inf">Фокус: ∞</string>
+    <string name="streaming_focus_auto">Фокус: Авто</string>
+    <string name="streaming_error_prefix">Ошибка: %1$s</string>
+    <!-- Причины сбоя движка (StreamingState.Failed.reasonRes) -->
+    <string name="streaming_error_encoder_preparation">Не удалось подготовить аудио/видео</string>
+    <string name="streaming_error_camera_unavailable">Нет камеры для выбранного направления</string>
+    <string name="streaming_error_camera_configuration">Не удалось настроить камеру на этом устройстве. Проверьте, не использует ли камеру другое приложение, и запустите трансляцию заново.</string>
+    <string name="streaming_error_camera_busy">Камера сейчас недоступна. Закройте другие приложения камеры и запустите трансляцию заново.</string>
+    <string name="streaming_error_camera_disconnected">Камера была отключена или недоступна. Проверьте другие приложения камеры и запустите трансляцию заново.</string>
+    <string name="streaming_error_camera_failed">Ошибка камеры. Закройте другие приложения камеры и запустите трансляцию заново.</string>
+    <string name="streaming_error_screen_capture_consent">Захват экрана не разрешён — запустите трансляцию заново и подтвердите в системном диалоге</string>
+    <string name="streaming_error_service_start">Не удалось запустить службу трансляции</string>
+    <string name="streaming_error_unknown">Неизвестная ошибка</string>
+    <string name="streaming_permission_required">Для трансляции нужны разрешения на доступ к камере, микрофону и уведомлениям. Нажмите «Начать трансляцию» снова и предоставьте разрешения.</string>
+    <string name="streaming_target_idle">готово</string>
+    <string name="streaming_target_preparing">подключение…</string>
+    <string name="streaming_target_streaming">в эфире</string>
+    <string name="streaming_target_failed">ошибка</string>
+    <string name="streaming_target_bitrate_kbps">%1$s кбит/с</string>
+    <string name="streaming_target_bitrate_mbps">%1$.1f Мбит/с</string>
+    <string name="streaming_source_camera">Камера</string>
+    <string name="streaming_source_screen">Экран</string>
+    <string name="streaming_source_video">Видео</string>
+    <string name="streaming_source_uvc">UVC-камера</string>
+    <string name="streaming_source_screen_active_hint">Снимок экрана активен — ведется потоковая передача экрана вашего устройства.</string>
+    <string name="streaming_source_video_active_hint">Видеопроигрыватель активен — ведется потоковая передача выбранного файла.</string>
+    <string name="streaming_source_video_pick">Выбрать видео</string>
+    <string name="streaming_source_video_pick_hint">Выберите видеофайл для потоковой передачи.</string>
+    <plurals name="twitch_viewers_count">
+        <item quantity="one">%1$d зритель</item>
+        <item quantity="few">%1$d зрителя</item>
+        <item quantity="many">%1$d зрителей</item>
+        <item quantity="other">%1$d зрителя</item>
+    </plurals>
+
+    <!-- Scenes (basic scenes) + auto scene switcher (StreamingScreen.kt) -->
+    <string name="scene_bar_title">Сцены</string>
+    <string name="scene_empty_hint">Сцен пока нет — сохраните текущую конфигурацию через «+»</string>
+    <string name="scene_name_hint">Название сцены</string>
+    <string name="scene_add">Сохранить</string>
+    <string name="scene_add_cancel">Отмена</string>
+    <string name="scene_delete_desc">Удалить активную сцену</string>
+    <string name="scene_default_name">Сцена %1$d</string>
+    <string name="scene_auto_switch">Автоматическое переключение</string>
+    <string name="scene_interval_seconds">Интервал (с)</string>
+
+
+    <!-- Video effects (VideoFilter.kt) -->
+    <string name="video_filter_none">Без фильтра</string>
+    <string name="video_filter_grayscale">Оттенки серого</string>
+    <string name="video_filter_sepia">Сепия</string>
+    <string name="video_filter_noise">Шум</string>
+    <string name="video_filter_negative">Негатив</string>
+    <string name="video_filter_edge_detection">Выделение контуров</string>
+    <string name="video_filter_cartoon">Мультфильм</string>
+    <string name="video_filter_pixelated">Пикселизация</string>
+    <string name="video_filter_blur">Размытие</string>
+    <string name="video_filter_beauty">Сглаживание</string>
+    <string name="video_filter_duotone">Дуотон</string>
+    <string name="streaming_filter_content_desc">Переключить видеофильтр</string>
+    <string name="streaming_filter_label">Фильтр: %1$s</string>
+
+    <!-- Low-Light-Boost (LowLightBoostController.kt) -->
+    <string name="streaming_boost_on">Повышение: Вкл.</string>
+    <string name="streaming_boost_off">Повышение: Выкл.</string>
+
+    <!-- Color-Spaces + 3D-LUTs (LutController.kt, ColorSpace.kt) -->
+    <string name="streaming_lut_none">Без LUT</string>
+    <string name="streaming_lut_warm">LUT: тёплый</string>
+    <string name="streaming_lut_cool">LUT: холодный</string>
+    <string name="color_space_srgb">sRGB</string>
+    <string name="color_space_p3">Display P3</string>
+    <string name="color_space_apple_log">Apple Log</string>
+    <string name="streaming_color_space_label">Цветовое пространство: %1$s</string>
+
+    <!-- Playback screen (PlaybackScreen.kt) -->
+    <string name="playback_previous">Предыдущий</string>
+    <string name="playback_play_pause">Воспроизведение/Пауза</string>
+    <string name="playback_next">Следующий</string>
+
+    <!-- Replay library (ReplayLibraryScreen.kt) -->
+    <string name="replay_library_title">Повторы</string>
+    <string name="replay_library_back">Назад</string>
+    <string name="replay_library_empty">Повторов пока нет. Чтобы начать запись, нажмите кнопку записи на экране трансляции.</string>
+    <string name="replay_library_empty_action">К экрану трансляции</string>
+    <string name="replay_library_play">Воспроизвести</string>
+    <string name="replay_library_share">Поделиться</string>
+    <string name="replay_use_as_source">Использовать как источник потока</string>
+    <string name="replay_use_as_source_title">Источник повтора активен</string>
+    <string name="replay_use_as_source_text">«%1$s» воспроизводится по кругу как источник видео. Сохраните сцену, чтобы закрепить этот источник.</string>
+    <string name="replay_use_as_source_ok">ОК</string>
+    <string name="streaming_source_replay_active_hint">Источник повтора активен — запись транслируется циклично.</string>
+    <string name="replay_library_delete">Удалить</string>
+    <string name="replay_library_delete_all">Удалить все</string>
+    <string name="replay_library_delete_title">Удалить повтор?</string>
+    <string name="replay_library_delete_text">«%1$s» будет удалено навсегда.</string>
+    <string name="replay_library_delete_confirm">Удалить</string>
+    <string name="replay_library_delete_cancel">Отмена</string>
+    <string name="replay_library_close_player">Закрыть</string>
+
+    <!-- Replay recording (StreamingScreen.kt) -->
+    <string name="streaming_replay_record">Записать</string>
+    <string name="streaming_replay_stop">Остановить запись</string>
+
+    <!-- Exposure + white balance (StreamingScreen.kt) -->
+    <string name="streaming_exposure_label">Экспозиция: %1$d</string>
+    <string name="streaming_auto_exposure_on">Экспозиция: Авто</string>
+    <string name="streaming_auto_exposure_off">Экспозиция: Ручная</string>
+    <string name="streaming_auto_wb_on">Баланс белого: Авто</string>
+    <string name="streaming_auto_wb_off">Баланс белого: ручной</string>
+
+    <!-- Self-check (StreamConfigValidator.kt) -->
+    <string name="stream_secondary_label">Вторая цель:</string>
+    <string name="stream_error_no_url">URL-адрес потока не настроен. Пожалуйста, добавьте его в настройки.</string>
+    <string name="stream_error_bad_scheme">Неподдерживаемый протокол «%1$s». Разрешены rtmp, rtmps и srt.</string>
+    <string name="stream_error_host_is_scheme">Хост «%1$s» похож на сместившийся токен протокола (напр. «rtmp:srt://host») — проверьте URL потока.</string>
+    <string name="stream_error_no_host">URL-адрес потока не содержит допустимого хоста сервера (например, rtmp://live.twitch.tv/app).</string>
+    <string name="stream_error_no_key">Не установлен ключ потока. Для Twitch, YouTube и Kick требуется ключ.</string>
+    <string name="stream_error_srt_tls">TLS не применяется к URL-адресу srt:// — URL-адрес будет использоваться в незашифрованном виде.</string>
+    <string name="streaming_preflight_title">Проверка перед эфиром</string>
+    <string name="streaming_preflight_dismiss">Закрыть панель</string>
+    <string name="streaming_preflight_encoder_cbr_mismatch">Кодировщик %1$s работает в режиме %2$s, хотя CBR поддерживается.</string>
+    <string name="streaming_preflight_encoder_vbr_only">Кодировщик %1$s работает в режиме %2$s — CBR не поддерживается.</string>
+    <string name="streaming_preflight_start_anyway">Всё равно начать</string>
+    <string name="streaming_preflight_blocked">Запуск заблокирован: сначала исправьте ошибки.</string>
+    <string name="streaming_preflight_fix_settings">Исправить в настройках</string>
+    <string name="streaming_preflight_fix_permissions">Открыть разрешения</string>
+    <string name="streaming_preflight_permission_camera_granted">Разрешение камеры: предоставлено</string>
+    <string name="streaming_preflight_permission_camera_missing">Разрешение камеры: отсутствует, будет запрошено при запуске</string>
+    <string name="streaming_preflight_permission_microphone_granted">Разрешение микрофона: предоставлено</string>
+    <string name="streaming_preflight_permission_microphone_missing">Разрешение микрофона: отсутствует, будет запрошено при запуске</string>
+    <string name="streaming_preflight_permission_notifications_granted">Разрешение на уведомления: предоставлено</string>
+    <string name="streaming_preflight_permission_notifications_missing">Разрешение на уведомления: отсутствует, будет запрошено при запуске</string>
+    <string name="streaming_preflight_precondition_stream_running">Трансляция уже идёт. Сначала остановите её.</string>
+    <string name="streaming_preflight_precondition_no_source">В активной сцене нет видеоисточника, трансляция покажет статичный кадр.</string>
+    <string name="streaming_preflight_precondition_target_failed">Цель трансляции не ответила при последней попытке, запуск повторит её.</string>
+
+    <!-- A11y: state descriptions for the streaming controls (TalkBack) -->
+    <string name="streaming_a11y_state_on">Включено</string>
+    <string name="streaming_a11y_state_off">Выключено</string>
+
+    <!-- Anonymisierung (Privacy-Zonen, P1) -->
+    <string name="privacy_master_toggle_label">Анонимизация</string>
+    <string name="streaming_privacy_zones">Зоны</string>
+    <string name="privacy_zone_editor_title">Редактор зон (анонимизация)</string>
+    <string name="privacy_zone_editor_hint">Перетаскивание перемещает зону, перетаскивание за край изменяет её размер. Максимум 4 зоны.</string>
+    <string name="privacy_zone_add">Добавить зону</string>
+    <string name="privacy_zone_delete">Удалить выбранную зону</string>
+    <string name="privacy_zone_editor_close">Закрыть редактор зон</string>
+    <!-- P2b: Ganzbild-Verpixelung (Standort-Schutz) -->
+    <string name="privacy_face_blur_toggle_label">Автоматически пикселизировать лица</string>
+    <string name="privacy_full_frame_toggle_label">Пикселизация всего кадра</string>
+    <!-- P4.1: анонимизация окружения (портретная вырезка, без модели) -->
+    <string name="privacy_environment_toggle_label">Пикселизация окружения (защита по контуру)</string>
+    <string name="privacy_environment_hint_outline">Только защита по контуру: человек должен оставаться внутри вырезки в центре кадра. Всё за её пределами сильно пикселизируется.</string>
+    <string name="streaming_controls">Управление</string>
+    <string name="streaming_replay_start_error">Не удалось начать запись. Проверьте разрешения камеры и микрофона и попробуйте снова.</string>
+    <string name="streaming_camera_profile">Профиль камеры: %1$d×%2$d · %3$d кадр/с</string>
+    <string name="streaming_camera_profile_fallback">Применён совместимый профиль</string>
+    <string name="streaming_camera_measured_fps">Фактически: %1$d кадр/с</string>
+    <string name="streaming_encoder_bitrate_mode">Кодировщик: %1$s · цель %2$s кбит/с · %3$s</string>
+    <string name="scene_editor_title">Редактор сцены</string>
+    <string name="scene_editor_cancel">Отмена</string>
+    <string name="scene_editor_undo">Отменить изменение</string>
+    <string name="scene_editor_redo">Повторить</string>
+    <string name="scene_editor_save">Сохранить</string>
+    <string name="scene_editor_image">Изображение</string>
+    <string name="scene_editor_video">Видео</string>
+    <string name="scene_editor_clock">Часы</string>
+    <string name="scene_editor_screen">Экран</string>
+    <string name="scene_editor_gesture_hint">Перетаскивайте для перемещения; сведите пальцы для изменения размера и поворота. Используйте маркеры для точной настройки.</string>
+    <string name="scene_editor_rename">Переименовать</string>
+    <string name="scene_editor_add_source">Добавить источник</string>
+    <string name="scene_editor_live_hint">Изменения сразу видны в предпросмотре и трансляции. Сохранение оставляет их; отмена восстанавливает прежнюю компоновку.</string>
+    <string name="scene_editor_privacy_hint">Режим конфиденциальности скрывает дополнительные источники прямого эфира.</string>
+    <string name="scene_editor_error">Не удалось выполнить операцию. Проверьте разрешения и повторите попытку.</string>
+    <string name="scene_editor_fullscreen">На весь экран</string>
+    <string name="scene_editor_pip">Картинка в картинке</string>
+    <string name="scene_editor_split">Рядом</string>
+    <string name="scene_editor_duplicate">Дублировать</string>
+    <string name="scene_editor_raise">Выше</string>
+    <string name="scene_editor_lower">Ниже</string>
+    <string name="scene_editor_remove">Удалить</string>
+    <string name="scene_editor_visible">Видимый</string>
+    <string name="scene_editor_active">Активен</string>
+    <string name="scene_editor_offline">Не в сети</string>
+    <string name="scene_editor_permission">Требуется разрешение</string>
+    <string name="scene_editor_suspended">Приостановлен</string>
+    <string name="scene_editor_retry">Повторить</string>
+    <string name="scene_editor_authorize_screen">Разрешить захват экрана</string>
+    <string name="scene_editor_text">Текст</string>
+    <string name="scene_editor_x">X</string>
+    <string name="scene_editor_y">Y</string>
+    <string name="scene_editor_width">Ширина</string>
+    <string name="scene_editor_height">Высота</string>
+    <string name="scene_editor_rotation">Поворот</string>
+    <string name="scene_editor_opacity">Непрозрачность</string>
+    <string name="scene_editor_crop_left">Обрезать слева</string>
+    <string name="scene_editor_crop_top">Обрезать сверху</string>
+    <string name="scene_editor_crop_right">Обрезать справа</string>
+    <string name="scene_editor_crop_bottom">Обрезать снизу</string>
+    <string name="scene_editor_fade">Плавный переход</string>
+    <string name="scene_editor_duration">Длительность</string>
+    <string name="scene_editor_camera">Камера</string>
+    <string name="scene_editor_no_sources">Нет доступных источников</string>
+    <string name="scene_editor_reuse">Повторно использовать источник</string>
+    <string name="scene_editor_camera_front">Передняя камера %1$s</string>
+    <string name="scene_editor_camera_external">Внешняя камера %1$s</string>
+    <string name="scene_editor_camera_back">Задняя камера %1$s</string>
+    <string name="scene_editor_degrees">%1$d°</string>
+    <string name="scene_editor_millis">%1$d мс</string>
+    <string name="scene_editor_percent">%1$d%%</string>
+    <string name="scene_editor_property_value">%1$s: %2$s</string>
+    <string name="scene_editor_open">Изменить слои</string>
+    <string name="scene_editor_usb">USB-камера</string>
+    <string name="scene_editor_usb_device">%1$s (%2$s)</string>
+
+    <!-- Applied capture path and measured output, separate from the requested preset. -->
+    <string name="camera_mode_title">Режим камеры</string>
+    <string name="camera_mode_standard">Стандартный</string>
+    <string name="camera_mode_experimental">60 FPS — экспериментальный</string>
+    <string name="camera_mode_description">Альтернативный захват с GL-фильтрами и оверлеями. Повышенная нагрузка; управление камерой во время экспериментального захвата ограничено.</string>
+    <string name="camera_mode_locked">Можно менять только до начала записи или трансляции.</string>
+    <string name="camera_mode_unsupported">Недоступно для выбранной камеры, разрешения или кодеков.</string>
+    <string name="camera_mode_applied">Применённый режим: %1$s</string>
+    <string name="camera_mode_fps_pending">Измеренный FPS: ожидание кадров</string>
+    <string name="camera_mode_measured_fps">Измеренный FPS: %1$d</string>
+    <string name="camera_mode_fallback_unsupported">Захват 60 FPS не поддерживается. Используется стандартный режим.</string>
+    <string name="camera_mode_fallback_preparation">Не удалось подготовить захват 60 FPS. Используется стандартный режим.</string>
+    <string name="camera_mode_capture_failed">Сбой экспериментальной камеры 60 FPS. Запись и трансляция остановлены; используется стандартный режим.</string>
+    <string name="camera_device_fallback">Не удалось настроить камеру. Перезапуск с профилем по умолчанию (720p, 30 FPS).</string>
+    <string name="camera_device_failed">Камера недоступна. Проверьте, не использует ли её другое приложение.</string>
+    <string name="camera_mode_recording_failed">Не удалось начать запись.</string>
+    <string name="camera_mode_preparing">Подготовка камеры 60 FPS…</string>
+    <string name="streaming_mode_fps">%1$d FPS</string>
+    <string name="streaming_bitrate_pending">— кбит/с</string>
+    <string name="streaming_uptime">%1$02d:%2$02d:%3$02d</string>
+    <string name="streaming_stop_confirm_title">Остановить эфир?</string>
+    <string name="streaming_stop_confirm_message">Трансляция будет остановлена для всех площадок.</string>
+    <string name="streaming_stop_confirm">Остановить</string>
+    <string name="streaming_keep_live">Продолжить эфир</string>
+    <string name="preview_zoom_picker">Управление масштабом</string>
+    <string name="preview_zoom_ratio">%1$s×</string>
+    <string name="streaming_fps_pending">— FPS</string>
+
+    <!-- YouTube Live (YouTubeLiveScreen.kt) -->
+    <string name="yt_live_screen_title">YouTube Live</string>
+    <string name="yt_live_nav_back">Назад</string>
+    <string name="yt_live_open_menu">YouTube Live</string>
+    <string name="yt_live_status_disconnected">Отключено</string>
+    <string name="yt_live_status_authenticating">Авторизация…</string>
+    <string name="yt_live_status_connected">Подключено</string>
+    <string name="yt_live_status_preparing_broadcast">Подготовка трансляции</string>
+    <string name="yt_live_status_connecting_encoder">Подключение кодера</string>
+    <string name="yt_live_status_sending_video">Отправка видео</string>
+    <string name="yt_live_status_receiving_video">YouTube получает видео</string>
+    <string name="yt_live_status_live">В ЭФИРЕ</string>
+    <string name="yt_live_status_reconnecting">Переподключение</string>
+    <string name="yt_live_status_error">Ошибка</string>
+    <string name="yt_live_account_title">Аккаунт YouTube</string>
+    <string name="yt_live_connect_desc">Подключите аккаунт Google через OAuth, чтобы выбрать канал YouTube и запускать прямые эфиры.</string>
+    <string name="yt_live_connect_button">Подключить аккаунт YouTube</string>
+    <string name="yt_live_disconnect_button">Отключить</string>
+    <string name="yt_live_channel_id">ID канала: %1$s</string>
+    <string name="yt_live_select_channel">Выбрать канал</string>
+    <string name="yt_live_channel_avatar_desc">Аватар канала YouTube</string>
+    <string name="yt_live_broadcast_section">Параметры трансляции</string>
+    <string name="yt_live_title_label">Название трансляции</string>
+    <string name="yt_live_title_placeholder">Например, Матч команд</string>
+    <string name="yt_live_description_label">Описание</string>
+    <string name="yt_live_description_placeholder">Необязательное описание матча или эфира</string>
+    <string name="yt_live_privacy_label">Доступ</string>
+    <string name="yt_live_privacy_public">Открытый доступ</string>
+    <string name="yt_live_privacy_unlisted">Доступ по ссылке</string>
+    <string name="yt_live_privacy_private">Ограниченный доступ</string>
+    <string name="yt_live_resolution_label">Разрешение</string>
+    <string name="yt_live_fps_label">Кадры/с (FPS)</string>
+    <string name="yt_live_fps_option">%1$d FPS</string>
+    <string name="yt_live_start_button">Начать ЭФИР</string>
+    <string name="yt_live_stop_button">Завершить ЭФИР</string>
+    <string name="yt_live_open_camera_button">Открыть превью камеры</string>
+    <string name="yt_live_watch_link_label">Ссылка на эфир YouTube</string>
+    <string name="yt_live_copy_link">Копировать ссылку</string>
+    <string name="yt_live_open_link">Открыть на YouTube</string>
+    <string name="yt_live_link_copied">Ссылка на эфир скопирована</string>
+    <string name="yt_live_reconnecting_progress">Попытка %1$d из %2$d — активная трансляция сохранена</string>
+    <string name="yt_live_bitrate_value">%1$d kbps</string>
+    <string name="yt_live_stream_health">Состояние потока: %1$s</string>
+    <string name="yt_live_stop_confirm_title">Завершить YouTube Live?</string>
+    <string name="yt_live_stop_confirm_message">Передача видео будет остановлена, а трансляция на YouTube — завершена.</string>
+    <string name="yt_live_stop_confirm">Завершить</string>
+    <string name="yt_live_keep_live">Продолжить эфир</string>
+    <string name="yt_live_dismiss_error">Скрыть</string>
+    <string name="yt_live_error_auth_cancelled">Авторизация YouTube отменена.</string>
+    <string name="yt_live_error_auth_required">Требуется авторизация YouTube. Подключите аккаунт.</string>
+    <string name="yt_live_error_token_expired">Срок действия токена истёк. Подключите аккаунт заново.</string>
+    <string name="yt_live_error_play_services">Сервисы Google Play недоступны или устарели.</string>
+    <string name="yt_live_error_no_channel">На этом аккаунте Google не найден канал YouTube.</string>
+    <string name="yt_live_error_live_not_enabled">Прямые трансляции не включены на этом канале (%1$s).</string>
+    <string name="yt_live_error_quota">Превышена квота YouTube API. Попробуйте позже.</string>
+    <string name="yt_live_error_missing_title">Введите название трансляции.</string>
+    <string name="yt_live_error_network">Сетевая ошибка при обращении к YouTube.</string>
+    <string name="yt_live_error_api">Ошибка YouTube API (%1$d): %2$s</string>
+    <string name="yt_live_error_encoder">Ошибка кодера/RTMPS: %1$s</string>
+    <string name="yt_live_error_transition">Не удалось перевести трансляцию в эфир: %1$s</string>
+    <string name="yt_live_error_ingestion">YouTube не вернул корректный адрес RTMPS.</string>
+    <string name="yt_live_permission_required">Для запуска эфира нужны разрешения камеры, микрофона и уведомлений.</string>
+</resources>
